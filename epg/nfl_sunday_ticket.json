@@ -1,47 +1,55 @@
 {
  "_meta": {
-  "week": 12,
+  "week": 13,
   "season": 2026,
-  "valid_until_utc": "2026-11-30T01:25:00+00:00",
+  "valid_until_utc": "2026-12-07T01:25:00+00:00",
   "source": "ESPN scoreboard API (auto)",
   "note": "Sunday-afternoon games -> Sunday Ticket 705-717 in kickoff order. Channel->game order is best-effort."
  },
  "epg-usa-nfl-sunday-705-detroit-lions-vs-buffalo-bills-08-15-pm-edt-81cba79d": [
-  "  <programme start=\"20261129180000 +0000\" stop=\"20261129211500 +0000\" channel=\"epg-usa-nfl-sunday-705-detroit-lions-vs-buffalo-bills-08-15-pm-edt-81cba79d\">\n    <title>NFL Football: New Orleans Saints at Cincinnati Bengals</title>\n    <desc>New Orleans Saints at Cincinnati Bengals. Kickoff 2:00 PM ET on CBS. Paycor Stadium, Cincinnati.</desc>\n    <category>Sports</category>\n  </programme>\n"
+  "  <programme start=\"20261206180000 +0000\" stop=\"20261206211500 +0000\" channel=\"epg-usa-nfl-sunday-705-detroit-lions-vs-buffalo-bills-08-15-pm-edt-81cba79d\">\n    <title>NFL Football: Detroit Lions at Atlanta Falcons</title>\n    <desc>Detroit Lions at Atlanta Falcons. Kickoff 2:00 PM ET on CBS. Mercedes-Benz Stadium, Atlanta.</desc>\n    <category>Sports</category>\n  </programme>\n"
  ],
  "_display_names": {
-  "epg-usa-nfl-sunday-705-detroit-lions-vs-buffalo-bills-08-15-pm-edt-81cba79d": "USA NFL Sunday 705: New Orleans Saints vs Cincinnati Bengals @ 2:00 PM ET",
-  "m3u-usa-nfl-sunday-706-detroit-lions-vs-buffalo-bills-0815-pm-ed": "USA NFL Sunday 706: New York Giants vs Indianapolis Colts @ 2:00 PM ET",
-  "m3u-usa-nfl-sunday-707-detroit-lions-vs-buffalo-bills-0815-pm-ed": "USA NFL Sunday 707: New York Jets vs Miami Dolphins @ 2:00 PM ET",
-  "m3u-usa-nfl-sunday-708": "USA NFL Sunday 708: Atlanta Falcons vs Minnesota Vikings @ 2:00 PM ET",
-  "m3u-usa-nfl-sunday-709": "USA NFL Sunday 709: Tennessee Titans vs Jacksonville Jaguars @ 2:00 PM ET",
-  "m3u-usa-nfl-sunday-710": "USA NFL Sunday 710: Baltimore Ravens vs Houston Texans @ 2:00 PM ET",
-  "m3u-usa-nfl-sunday-711": "USA NFL Sunday 711: New England Patriots vs Los Angeles Chargers @ 5:05 PM ET",
-  "m3u-usa-nfl-sunday-712": "USA NFL Sunday 712: Washington Commanders vs Arizona Cardinals @ 5:25 PM ET",
-  "m3u-usa-nfl-sunday-713": "USA NFL Sunday 713: Seattle Seahawks vs San Francisco 49ers @ 5:25 PM ET"
+  "epg-usa-nfl-sunday-705-detroit-lions-vs-buffalo-bills-08-15-pm-edt-81cba79d": "USA NFL Sunday 705: Detroit Lions vs Atlanta Falcons @ 2:00 PM ET",
+  "m3u-usa-nfl-sunday-706-detroit-lions-vs-buffalo-bills-0815-pm-ed": "USA NFL Sunday 706: Jacksonville Jaguars vs Chicago Bears @ 2:00 PM ET",
+  "m3u-usa-nfl-sunday-707-detroit-lions-vs-buffalo-bills-0815-pm-ed": "USA NFL Sunday 707: Cincinnati Bengals vs Cleveland Browns @ 2:00 PM ET",
+  "m3u-usa-nfl-sunday-708": "USA NFL Sunday 708: Washington Commanders vs Tennessee Titans @ 2:00 PM ET",
+  "m3u-usa-nfl-sunday-709": "USA NFL Sunday 709: Green Bay Packers vs New Orleans Saints @ 2:00 PM ET",
+  "m3u-usa-nfl-sunday-710": "USA NFL Sunday 710: San Francisco 49ers vs New York Giants @ 2:00 PM ET",
+  "m3u-usa-nfl-sunday-711": "USA NFL Sunday 711: Los Angeles Chargers vs Tampa Bay Buccaneers @ 2:00 PM ET",
+  "m3u-usa-nfl-sunday-712": "USA NFL Sunday 712: Miami Dolphins vs Denver Broncos @ 5:05 PM ET",
+  "m3u-usa-nfl-sunday-713": "USA NFL Sunday 713: Philadelphia Eagles vs Arizona Cardinals @ 5:05 PM ET",
+  "m3u-usa-nfl-sunday-714": "USA NFL Sunday 714: Carolina Panthers vs Minnesota Vikings @ 5:25 PM ET",
+  "m3u-usa-nfl-sunday-715": "USA NFL Sunday 715: Buffalo Bills vs New England Patriots @ 5:25 PM ET"
  },
  "m3u-usa-nfl-sunday-706-detroit-lions-vs-buffalo-bills-0815-pm-ed": [
-  "  <programme start=\"20261129180000 +0000\" stop=\"20261129211500 +0000\" channel=\"m3u-usa-nfl-sunday-706-detroit-lions-vs-buffalo-bills-0815-pm-ed\">\n    <title>NFL Football: New York Giants at Indianapolis Colts</title>\n    <desc>New York Giants at Indianapolis Colts. Kickoff 2:00 PM ET on Fox. Lucas Oil Stadium, Indianapolis.</desc>\n    <category>Sports</category>\n  </programme>\n"
+  "  <programme start=\"20261206180000 +0000\" stop=\"20261206211500 +0000\" channel=\"m3u-usa-nfl-sunday-706-detroit-lions-vs-buffalo-bills-0815-pm-ed\">\n    <title>NFL Football: Jacksonville Jaguars at Chicago Bears</title>\n    <desc>Jacksonville Jaguars at Chicago Bears. Kickoff 2:00 PM ET on Fox. Soldier Field, Chicago.</desc>\n    <category>Sports</category>\n  </programme>\n"
  ],
  "m3u-usa-nfl-sunday-707-detroit-lions-vs-buffalo-bills-0815-pm-ed": [
-  "  <programme start=\"20261129180000 +0000\" stop=\"20261129211500 +0000\" channel=\"m3u-usa-nfl-sunday-707-detroit-lions-vs-buffalo-bills-0815-pm-ed\">\n    <title>NFL Football: New York Jets at Miami Dolphins</title>\n    <desc>New York Jets at Miami Dolphins. Kickoff 2:00 PM ET on CBS. Hard Rock Stadium, Miami Gardens.</desc>\n    <category>Sports</category>\n  </programme>\n"
+  "  <programme start=\"20261206180000 +0000\" stop=\"20261206211500 +0000\" channel=\"m3u-usa-nfl-sunday-707-detroit-lions-vs-buffalo-bills-0815-pm-ed\">\n    <title>NFL Football: Cincinnati Bengals at Cleveland Browns</title>\n    <desc>Cincinnati Bengals at Cleveland Browns. Kickoff 2:00 PM ET on CBS. Huntington Bank Field, Cleveland.</desc>\n    <category>Sports</category>\n  </programme>\n"
  ],
  "m3u-usa-nfl-sunday-708": [
-  "  <programme start=\"20261129180000 +0000\" stop=\"20261129211500 +0000\" channel=\"m3u-usa-nfl-sunday-708\">\n    <title>NFL Football: Atlanta Falcons at Minnesota Vikings</title>\n    <desc>Atlanta Falcons at Minnesota Vikings. Kickoff 2:00 PM ET on Fox. U.S. Bank Stadium, Minneapolis.</desc>\n    <category>Sports</category>\n  </programme>\n"
+  "  <programme start=\"20261206180000 +0000\" stop=\"20261206211500 +0000\" channel=\"m3u-usa-nfl-sunday-708\">\n    <title>NFL Football: Washington Commanders at Tennessee Titans</title>\n    <desc>Washington Commanders at Tennessee Titans. Kickoff 2:00 PM ET on CBS. Nissan Stadium, Nashville.</desc>\n    <category>Sports</category>\n  </programme>\n"
  ],
  "m3u-usa-nfl-sunday-709": [
-  "  <programme start=\"20261129180000 +0000\" stop=\"20261129211500 +0000\" channel=\"m3u-usa-nfl-sunday-709\">\n    <title>NFL Football: Tennessee Titans at Jacksonville Jaguars</title>\n    <desc>Tennessee Titans at Jacksonville Jaguars. Kickoff 2:00 PM ET on Fox. EverBank Stadium, Jacksonville.</desc>\n    <category>Sports</category>\n  </programme>\n"
+  "  <programme start=\"20261206180000 +0000\" stop=\"20261206211500 +0000\" channel=\"m3u-usa-nfl-sunday-709\">\n    <title>NFL Football: Green Bay Packers at New Orleans Saints</title>\n    <desc>Green Bay Packers at New Orleans Saints. Kickoff 2:00 PM ET on Fox. Caesars Superdome, New Orleans.</desc>\n    <category>Sports</category>\n  </programme>\n"
  ],
  "m3u-usa-nfl-sunday-710": [
-  "  <programme start=\"20261129180000 +0000\" stop=\"20261129211500 +0000\" channel=\"m3u-usa-nfl-sunday-710\">\n    <title>NFL Football: Baltimore Ravens at Houston Texans</title>\n    <desc>Baltimore Ravens at Houston Texans. Kickoff 2:00 PM ET on CBS. Reliant Stadium, Houston.</desc>\n    <category>Sports</category>\n  </programme>\n"
+  "  <programme start=\"20261206180000 +0000\" stop=\"20261206211500 +0000\" channel=\"m3u-usa-nfl-sunday-710\">\n    <title>NFL Football: San Francisco 49ers at New York Giants</title>\n    <desc>San Francisco 49ers at New York Giants. Kickoff 2:00 PM ET on Fox. MetLife Stadium, East Rutherford.</desc>\n    <category>Sports</category>\n  </programme>\n"
  ],
  "m3u-usa-nfl-sunday-711": [
-  "  <programme start=\"20261129210500 +0000\" stop=\"20261130002000 +0000\" channel=\"m3u-usa-nfl-sunday-711\">\n    <title>NFL Football: New England Patriots at Los Angeles Chargers</title>\n    <desc>New England Patriots at Los Angeles Chargers. Kickoff 5:05 PM ET on CBS. SoFi Stadium, Inglewood.</desc>\n    <category>Sports</category>\n  </programme>\n"
+  "  <programme start=\"20261206180000 +0000\" stop=\"20261206211500 +0000\" channel=\"m3u-usa-nfl-sunday-711\">\n    <title>NFL Football: Los Angeles Chargers at Tampa Bay Buccaneers</title>\n    <desc>Los Angeles Chargers at Tampa Bay Buccaneers. Kickoff 2:00 PM ET on CBS. Raymond James Stadium, Tampa.</desc>\n    <category>Sports</category>\n  </programme>\n"
  ],
  "m3u-usa-nfl-sunday-712": [
-  "  <programme start=\"20261129212500 +0000\" stop=\"20261130004000 +0000\" channel=\"m3u-usa-nfl-sunday-712\">\n    <title>NFL Football: Washington Commanders at Arizona Cardinals</title>\n    <desc>Washington Commanders at Arizona Cardinals. Kickoff 5:25 PM ET on Fox. State Farm Stadium, Glendale.</desc>\n    <category>Sports</category>\n  </programme>\n"
+  "  <programme start=\"20261206210500 +0000\" stop=\"20261207002000 +0000\" channel=\"m3u-usa-nfl-sunday-712\">\n    <title>NFL Football: Miami Dolphins at Denver Broncos</title>\n    <desc>Miami Dolphins at Denver Broncos. Kickoff 5:05 PM ET on Fox. Empower Field at Mile High, Denver.</desc>\n    <category>Sports</category>\n  </programme>\n"
  ],
  "m3u-usa-nfl-sunday-713": [
-  "  <programme start=\"20261129212500 +0000\" stop=\"20261130004000 +0000\" channel=\"m3u-usa-nfl-sunday-713\">\n    <title>NFL Football: Seattle Seahawks at San Francisco 49ers</title>\n    <desc>Seattle Seahawks at San Francisco 49ers. Kickoff 5:25 PM ET on Fox. Levi's Stadium, Santa Clara.</desc>\n    <category>Sports</category>\n  </programme>\n"
+  "  <programme start=\"20261206210500 +0000\" stop=\"20261207002000 +0000\" channel=\"m3u-usa-nfl-sunday-713\">\n    <title>NFL Football: Philadelphia Eagles at Arizona Cardinals</title>\n    <desc>Philadelphia Eagles at Arizona Cardinals. Kickoff 5:05 PM ET on Fox. State Farm Stadium, Glendale.</desc>\n    <category>Sports</category>\n  </programme>\n"
+ ],
+ "m3u-usa-nfl-sunday-714": [
+  "  <programme start=\"20261206212500 +0000\" stop=\"20261207004000 +0000\" channel=\"m3u-usa-nfl-sunday-714\">\n    <title>NFL Football: Carolina Panthers at Minnesota Vikings</title>\n    <desc>Carolina Panthers at Minnesota Vikings. Kickoff 5:25 PM ET on CBS. U.S. Bank Stadium, Minneapolis.</desc>\n    <category>Sports</category>\n  </programme>\n"
+ ],
+ "m3u-usa-nfl-sunday-715": [
+  "  <programme start=\"20261206212500 +0000\" stop=\"20261207004000 +0000\" channel=\"m3u-usa-nfl-sunday-715\">\n    <title>NFL Football: Buffalo Bills at New England Patriots</title>\n    <desc>Buffalo Bills at New England Patriots. Kickoff 5:25 PM ET on CBS. Gillette Stadium, Foxborough.</desc>\n    <category>Sports</category>\n  </programme>\n"
  ]
 }
