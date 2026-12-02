@@ -1,7 +1,7 @@
 {
  "_meta": {
   "valid_until_utc": "2026-12-06T23:00:00+00:00",
-  "generated_utc": "2026-12-01T12:00:44.732850+00:00",
+  "generated_utc": "2026-12-02T12:00:44.094185+00:00",
   "source": "api.floracing.com public schedule (auto)",
   "note": "FloRacing events -> USA Flo Racing (m3u-usa-flo-racing). Real titles/times from FloRacing's own schedule; overlapping evening events kept at real times (best-effort, one channel). Marathon/evergreen blocks capped at 6h."
  },
@@ -9,10 +9,9 @@
   "m3u-usa-flo-racing": "USA Flo Racing"
  },
  "m3u-usa-flo-racing": [
-  "  <programme start=\"20261201120003 +0000\" stop=\"20261201180003 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>FloRacing 24/7</title>\n    <desc>FloRacing 24/7 -- Austin, TX. 8:00 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261201120003 +0000\" stop=\"20261201180003 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PBR RidePass</title>\n    <desc>PBR RidePass. 8:00 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261201120003 +0000\" stop=\"20261201180003 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Eibach Gateway Dirt Natl's Track Build</title>\n    <desc>Eibach Gateway Dirt Natl's Track Build -- 701 Convention Plaza \u00b7 St. Louis, MO \u00b7 2026 Gateway Dirt Nationals Track Build. 8:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261202004500 +0000\" stop=\"20261202055900 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Snowball Derby Kickoff Show</title>\n    <desc>Snowball Derby Kickoff Show -- Ticket Sports Bar 2 \u00b7 Pensacola, FL. 8:45 PM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261202115956 +0000\" stop=\"20261202175956 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>FloRacing 24/7</title>\n    <desc>FloRacing 24/7 -- Austin, TX. 7:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261202115956 +0000\" stop=\"20261202175956 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PBR RidePass</title>\n    <desc>PBR RidePass. 7:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261202115956 +0000\" stop=\"20261202175956 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Eibach Gateway Dirt Natl's Track Build</title>\n    <desc>Eibach Gateway Dirt Natl's Track Build -- 701 Convention Plaza \u00b7 St. Louis, MO \u00b7 2026 Gateway Dirt Nationals Track Build. 7:59 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20261202150000 +0000\" stop=\"20261202210000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Snowball Derby at Five Flags</title>\n    <desc>Snowball Derby at Five Flags -- Five Flags Speedway \u00b7 Pensacola, FL \u00b7 2026 Snowball Derby at Five Flags Speedway. 11:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20261202220000 +0000\" stop=\"20261203040000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Eibach Gateway Dirt Natl's Kickoff Show</title>\n    <desc>Eibach Gateway Dirt Natl's Kickoff Show -- 701 Convention Plaza \u00b7 St. Louis, MO. 6:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20261203154500 +0000\" stop=\"20261203214500 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Snowball Derby at Five Flags</title>\n    <desc>Snowball Derby at Five Flags -- Five Flags Speedway \u00b7 Pensacola, FL \u00b7 Day 1. 11:45 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
