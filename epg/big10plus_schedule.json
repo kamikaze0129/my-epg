@@ -1,54 +1,54 @@
 {
  "_meta": {
-  "valid_until_utc": "2026-12-05T03:30:00+00:00",
-  "generated_utc": "2026-12-03T11:56:02.096984+00:00",
+  "valid_until_utc": "2026-12-05T05:00:00+00:00",
+  "generated_utc": "2026-12-04T11:56:05.561747+00:00",
   "source": "ESPN scoreboard API, womens-college-volleyball (auto)",
   "note": "Upcoming Big Ten volleyball -> BIG10+ 01-24 in chronological order, cycling. Channel->game mapping is best-effort: the provider assigns events opaquely. Keys are logical IDs; the builder resolves each number to the actual roster ID."
  },
  "m3u-big10-01": [
-  "  <programme start=\"20261203210000 +0000\" stop=\"20261203230000 +0000\" channel=\"m3u-big10-01\">\n    <title>Volleyball (W): Dayton Flyers at Michigan State Spartans</title>\n    <desc>Dayton Flyers at Michigan State Spartans. First serve 5:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261204220000 +0000\" stop=\"20261205000000 +0000\" channel=\"m3u-big10-01\">\n    <title>Volleyball (W): Georgia Bulldogs at Minnesota Golden Gophers</title>\n    <desc>Georgia Bulldogs at Minnesota Golden Gophers. First serve 6:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ],
  "_display_names": {
-  "m3u-big10-01": "BIG10+ 01: Volleyball (W) Dayton Flyers at Michigan State Spartans Thu @ Dec 3 5:00PM ET",
-  "m3u-big10-02": "BIG10+ 02: Volleyball (W) Toledo Rockets at Washington Huskies Thu @ Dec 3 5:00PM ET",
-  "m3u-big10-03": "BIG10+ 03: Volleyball (W) Colorado State Rams at UCLA Bruins Thu @ Dec 3 7:00PM ET",
-  "m3u-big10-04": "BIG10+ 04: Volleyball (W) Fairleigh Dickinson Knights at Nebraska Cornhuskers Thu @ Dec 3 9:00PM ET",
-  "m3u-big10-05": "BIG10+ 05: Volleyball (W) New Hampshire Wildcats at Wisconsin Badgers Thu @ Dec 3 9:00PM ET",
-  "m3u-big10-06": "BIG10+ 06: Volleyball (W) Cal Poly Mustangs at Oregon Ducks Thu @ Dec 3 11:00PM ET",
-  "m3u-big10-07": "BIG10+ 07: Volleyball (W) Georgia Bulldogs at Minnesota Golden Gophers Fri @ Dec 4 6:00PM ET",
-  "m3u-big10-08": "BIG10+ 08: Volleyball (W) Lipscomb Bisons at Indiana Hoosiers Fri @ Dec 4 6:00PM ET",
-  "m3u-big10-09": "BIG10+ 09: Volleyball (W) Colorado Buffaloes at Illinois Fighting Illini Fri @ Dec 4 6:00PM ET",
-  "m3u-big10-10": "BIG10+ 10: Volleyball (W) American University Eagles at Purdue Boilermakers Fri @ Dec 4 8:00PM ET",
-  "m3u-big10-11": "BIG10+ 11: Volleyball (W) Fairfield Stags at Penn State Nittany Lions Fri @ Dec 4 8:30PM ET"
+  "m3u-big10-01": "BIG10+ 01: Volleyball (W) Georgia Bulldogs at Minnesota Golden Gophers Fri @ Dec 4 6:00PM ET",
+  "m3u-big10-02": "BIG10+ 02: Volleyball (W) Lipscomb Bisons at Indiana Hoosiers Fri @ Dec 4 6:00PM ET",
+  "m3u-big10-03": "BIG10+ 03: Volleyball (W) Colorado Buffaloes at Illinois Fighting Illini Fri @ Dec 4 6:00PM ET",
+  "m3u-big10-04": "BIG10+ 04: Volleyball (W) Michigan State Spartans at Pittsburgh Panthers Fri @ Dec 4 8:00PM ET",
+  "m3u-big10-05": "BIG10+ 05: Volleyball (W) Washington Huskies at Kentucky Wildcats Fri @ Dec 4 8:00PM ET",
+  "m3u-big10-06": "BIG10+ 06: Volleyball (W) American University Eagles at Purdue Boilermakers Fri @ Dec 4 8:00PM ET",
+  "m3u-big10-07": "BIG10+ 07: Volleyball (W) Fairfield Stags at Penn State Nittany Lions Fri @ Dec 4 8:30PM ET",
+  "m3u-big10-08": "BIG10+ 08: Volleyball (W) Miami Hurricanes at Nebraska Cornhuskers Fri @ Dec 4 9:00PM ET",
+  "m3u-big10-09": "BIG10+ 09: Volleyball (W) Creighton Bluejays at Wisconsin Badgers Fri @ Dec 4 9:00PM ET",
+  "m3u-big10-10": "BIG10+ 10: Volleyball (W) UCLA Bruins at Arizona State Sun Devils Fri @ Dec 4 9:00PM ET",
+  "m3u-big10-11": "BIG10+ 11: Volleyball (W) Missouri Tigers at Oregon Ducks Fri @ Dec 4 10:00PM ET"
  },
  "m3u-big10-02": [
-  "  <programme start=\"20261203210000 +0000\" stop=\"20261203230000 +0000\" channel=\"m3u-big10-02\">\n    <title>Volleyball (W): Toledo Rockets at Washington Huskies</title>\n    <desc>Toledo Rockets at Washington Huskies. First serve 5:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261204220000 +0000\" stop=\"20261205000000 +0000\" channel=\"m3u-big10-02\">\n    <title>Volleyball (W): Lipscomb Bisons at Indiana Hoosiers</title>\n    <desc>Lipscomb Bisons at Indiana Hoosiers. First serve 6:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ],
  "m3u-big10-03": [
-  "  <programme start=\"20261203230000 +0000\" stop=\"20261204010000 +0000\" channel=\"m3u-big10-03\">\n    <title>Volleyball (W): Colorado State Rams at UCLA Bruins</title>\n    <desc>Colorado State Rams at UCLA Bruins. First serve 7:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261204220000 +0000\" stop=\"20261205000000 +0000\" channel=\"m3u-big10-03\">\n    <title>Volleyball (W): Colorado Buffaloes at Illinois Fighting Illini</title>\n    <desc>Colorado Buffaloes at Illinois Fighting Illini. First serve 6:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ],
  "m3u-big10-04": [
-  "  <programme start=\"20261204010000 +0000\" stop=\"20261204030000 +0000\" channel=\"m3u-big10-04\">\n    <title>Volleyball (W): Fairleigh Dickinson Knights at Nebraska Cornhuskers</title>\n    <desc>Fairleigh Dickinson Knights at Nebraska Cornhuskers. First serve 9:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261205000000 +0000\" stop=\"20261205020000 +0000\" channel=\"m3u-big10-04\">\n    <title>Volleyball (W): Michigan State Spartans at Pittsburgh Panthers</title>\n    <desc>Michigan State Spartans at Pittsburgh Panthers. First serve 8:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ],
  "m3u-big10-05": [
-  "  <programme start=\"20261204010000 +0000\" stop=\"20261204030000 +0000\" channel=\"m3u-big10-05\">\n    <title>Volleyball (W): New Hampshire Wildcats at Wisconsin Badgers</title>\n    <desc>New Hampshire Wildcats at Wisconsin Badgers. First serve 9:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261205000000 +0000\" stop=\"20261205020000 +0000\" channel=\"m3u-big10-05\">\n    <title>Volleyball (W): Washington Huskies at Kentucky Wildcats</title>\n    <desc>Washington Huskies at Kentucky Wildcats. First serve 8:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ],
  "m3u-big10-06": [
-  "  <programme start=\"20261204030000 +0000\" stop=\"20261204050000 +0000\" channel=\"m3u-big10-06\">\n    <title>Volleyball (W): Cal Poly Mustangs at Oregon Ducks</title>\n    <desc>Cal Poly Mustangs at Oregon Ducks. First serve 11:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261205000000 +0000\" stop=\"20261205020000 +0000\" channel=\"m3u-big10-06\">\n    <title>Volleyball (W): American University Eagles at Purdue Boilermakers</title>\n    <desc>American University Eagles at Purdue Boilermakers. First serve 8:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ],
  "m3u-big10-07": [
-  "  <programme start=\"20261204220000 +0000\" stop=\"20261205000000 +0000\" channel=\"m3u-big10-07\">\n    <title>Volleyball (W): Georgia Bulldogs at Minnesota Golden Gophers</title>\n    <desc>Georgia Bulldogs at Minnesota Golden Gophers. First serve 6:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261205003000 +0000\" stop=\"20261205023000 +0000\" channel=\"m3u-big10-07\">\n    <title>Volleyball (W): Fairfield Stags at Penn State Nittany Lions</title>\n    <desc>Fairfield Stags at Penn State Nittany Lions. First serve 8:30 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ],
  "m3u-big10-08": [
-  "  <programme start=\"20261204220000 +0000\" stop=\"20261205000000 +0000\" channel=\"m3u-big10-08\">\n    <title>Volleyball (W): Lipscomb Bisons at Indiana Hoosiers</title>\n    <desc>Lipscomb Bisons at Indiana Hoosiers. First serve 6:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261205010000 +0000\" stop=\"20261205030000 +0000\" channel=\"m3u-big10-08\">\n    <title>Volleyball (W): Miami Hurricanes at Nebraska Cornhuskers</title>\n    <desc>Miami Hurricanes at Nebraska Cornhuskers. First serve 9:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ],
  "m3u-big10-09": [
-  "  <programme start=\"20261204220000 +0000\" stop=\"20261205000000 +0000\" channel=\"m3u-big10-09\">\n    <title>Volleyball (W): Colorado Buffaloes at Illinois Fighting Illini</title>\n    <desc>Colorado Buffaloes at Illinois Fighting Illini. First serve 6:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261205010000 +0000\" stop=\"20261205030000 +0000\" channel=\"m3u-big10-09\">\n    <title>Volleyball (W): Creighton Bluejays at Wisconsin Badgers</title>\n    <desc>Creighton Bluejays at Wisconsin Badgers. First serve 9:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ],
  "m3u-big10-10": [
-  "  <programme start=\"20261205000000 +0000\" stop=\"20261205020000 +0000\" channel=\"m3u-big10-10\">\n    <title>Volleyball (W): American University Eagles at Purdue Boilermakers</title>\n    <desc>American University Eagles at Purdue Boilermakers. First serve 8:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261205010000 +0000\" stop=\"20261205030000 +0000\" channel=\"m3u-big10-10\">\n    <title>Volleyball (W): UCLA Bruins at Arizona State Sun Devils</title>\n    <desc>UCLA Bruins at Arizona State Sun Devils. First serve 9:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ],
  "m3u-big10-11": [
-  "  <programme start=\"20261205003000 +0000\" stop=\"20261205023000 +0000\" channel=\"m3u-big10-11\">\n    <title>Volleyball (W): Fairfield Stags at Penn State Nittany Lions</title>\n    <desc>Fairfield Stags at Penn State Nittany Lions. First serve 8:30 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261205020000 +0000\" stop=\"20261205040000 +0000\" channel=\"m3u-big10-11\">\n    <title>Volleyball (W): Missouri Tigers at Oregon Ducks</title>\n    <desc>Missouri Tigers at Oregon Ducks. First serve 10:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ]
 }
