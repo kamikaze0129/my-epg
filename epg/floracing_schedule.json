@@ -1,7 +1,7 @@
 {
  "_meta": {
   "valid_until_utc": "2026-12-12T04:45:00+00:00",
-  "generated_utc": "2026-12-05T12:00:36.206484+00:00",
+  "generated_utc": "2026-12-06T12:00:33.825883+00:00",
   "source": "api.floracing.com public schedule (auto)",
   "note": "FloRacing events -> USA Flo Racing (m3u-usa-flo-racing). Real titles/times from FloRacing's own schedule; overlapping evening events kept at real times (best-effort, one channel). Marathon/evergreen blocks capped at 6h."
  },
@@ -9,11 +9,8 @@
   "m3u-usa-flo-racing": "USA Flo Racing"
  },
  "m3u-usa-flo-racing": [
-  "  <programme start=\"20261205115957 +0000\" stop=\"20261205175957 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>FloRacing 24/7</title>\n    <desc>FloRacing 24/7 -- Austin, TX. 7:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261205115957 +0000\" stop=\"20261205175957 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PBR RidePass</title>\n    <desc>PBR RidePass. 7:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261205140000 +0000\" stop=\"20261205200000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Snowbird Outlaw Nationals at Bradenton</title>\n    <desc>Snowbird Outlaw Nationals at Bradenton -- Bradenton Motorsports Park \u00b7 Bradenton, FL \u00b7 Day 2. 10:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261205154500 +0000\" stop=\"20261205214500 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Snowball Derby at Five Flags</title>\n    <desc>Snowball Derby at Five Flags -- Five Flags Speedway \u00b7 Pensacola, FL \u00b7 Day 3. 11:45 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261205200000 +0000\" stop=\"20261206020000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Eibach Gateway Dirt Nationals</title>\n    <desc>Eibach Gateway Dirt Nationals -- The Dome at America's Center \u00b7 St. Louis, MO \u00b7 Day 3. 4:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261206115953 +0000\" stop=\"20261206175953 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>FloRacing 24/7</title>\n    <desc>FloRacing 24/7 -- Austin, TX. 7:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261206115953 +0000\" stop=\"20261206175953 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PBR RidePass</title>\n    <desc>PBR RidePass. 7:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20261206140000 +0000\" stop=\"20261206200000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Snowbird Outlaw Nationals at Bradenton</title>\n    <desc>Snowbird Outlaw Nationals at Bradenton -- Bradenton Motorsports Park \u00b7 Bradenton, FL \u00b7 Day 3. 10:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20261206170000 +0000\" stop=\"20261206230000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Snowball Derby at Five Flags</title>\n    <desc>Snowball Derby at Five Flags -- Five Flags Speedway \u00b7 Pensacola, FL \u00b7 Day 4. 1:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20261210140000 +0000\" stop=\"20261210200000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PRI Conference</title>\n    <desc>PRI Conference. 10:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
