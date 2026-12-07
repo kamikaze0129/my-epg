@@ -1796,11 +1796,17 @@ def ensure_icons(out_path, roster):
 # file too): shared provider ids that TiviMate can never split by id.
 # afrotv.us is carried by BOTH USA Afro and USA MY 65 WRBW Orlando;
 # a3cine.us by FX West, KTXS Abilene, KOCO, NBCSN Northwest and
-# Telemundo KIFI; tlc.us by TLC East, East LHD and West. In each case
+# Telemundo KIFI; tlc.us by TLC East, East LHD and West; retroplex.us
+# by USA RetroPlex East, West and Latin RetroPlex TV (2026-12-07:
+# East+West showed No information — retroplex.us data is a ~1-day
+# OnTVTonight window that expired Dec 6 11:17 PM EST, while fresh
+# multi-day data sits under the epg-usa ids). In each case
 # the distinct guide already exists in the file under its own id
 # (epg-usa-afro / epg-usa-my-65, epg-usa-fx-west / epg-usa-abc-12-ktxs /
 # epg-usa-abc-5-koco / epg-usa-nbcsn-northwest / epg-id-idaho-falls-
-# telemundo-kifi, epg-usa-tlc-east / east-lhd / west) with a
+# telemundo-kifi, epg-usa-tlc-east / east-lhd / west,
+# epg-usa-retroplex-east / epg-usa-retroplex-west; Latin has only a
+# 1-programme placeholder under epg-usa-latin-retroplex-tv) with a
 # display-name exactly matching the stream's tvg-name. Dropping the
 # shared-id channel forces TiviMate past its id match into its
 # tvg-name / display-name fallback, which is the only file-side way
@@ -1808,7 +1814,7 @@ def ensure_icons(out_path, roster):
 # does NOT fall back, those streams show No information instead of
 # a wrong guide — that is the Tuesday test, and the revert is to
 # delete this stage. This stage never overwrites a distinct guide.
-DROP_SHARED_IDS = ("afrotv.us", "a3cine.us", "tlc.us")
+DROP_SHARED_IDS = ("afrotv.us", "a3cine.us", "tlc.us", "retroplex.us")
 
 
 def drop_shared_id_channels(out_path):
