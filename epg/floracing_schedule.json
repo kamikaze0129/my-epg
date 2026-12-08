@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "valid_until_utc": "2026-12-12T04:45:00+00:00",
-  "generated_utc": "2026-12-07T12:00:36.894676+00:00",
+  "valid_until_utc": "2026-12-12T04:59:59+00:00",
+  "generated_utc": "2026-12-08T12:00:37.540970+00:00",
   "source": "api.floracing.com public schedule (auto)",
   "note": "FloRacing events -> USA Flo Racing (m3u-usa-flo-racing). Real titles/times from FloRacing's own schedule; overlapping evening events kept at real times (best-effort, one channel). Marathon/evergreen blocks capped at 6h."
  },
@@ -9,10 +9,11 @@
   "m3u-usa-flo-racing": "USA Flo Racing"
  },
  "m3u-usa-flo-racing": [
-  "  <programme start=\"20261207115954 +0000\" stop=\"20261207175954 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>FloRacing 24/7</title>\n    <desc>FloRacing 24/7 -- Austin, TX. 7:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261207115954 +0000\" stop=\"20261207175954 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PBR RidePass</title>\n    <desc>PBR RidePass. 7:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261208115954 +0000\" stop=\"20261208175954 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>FloRacing 24/7</title>\n    <desc>FloRacing 24/7 -- Austin, TX. 7:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261208115954 +0000\" stop=\"20261208175954 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PBR RidePass</title>\n    <desc>PBR RidePass. 7:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20261210140000 +0000\" stop=\"20261210200000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PRI Conference</title>\n    <desc>PRI Conference. 10:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261211000000 +0000\" stop=\"20261211010000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Lucas Oil Late Model Dirt Series Banquet</title>\n    <desc>Lucas Oil Late Model Dirt Series Banquet -- Lucas Oil Stadium - Venue \u00b7 Indianapolis, IN. time TBD.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261211224500 +0000\" stop=\"20261212044500 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PDRA Banquet</title>\n    <desc>PDRA Banquet -- Indianapolis Marriott Downtown \u00b7 Indianapolis, IN. 6:45 PM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n"
+  "  <programme start=\"20261211224500 +0000\" stop=\"20261212044500 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PDRA Banquet</title>\n    <desc>PDRA Banquet -- 350 W Maryland St \u00b7 Indianapolis, IN. 6:45 PM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261212000000 +0000\" stop=\"20261212045959 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Lucas Oil Late Model Dirt Series Banquet</title>\n    <desc>Lucas Oil Late Model Dirt Series Banquet -- 500 S Capitol Ave \u00b7 Indianapolis, IN. 8:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261212003000 +0000\" stop=\"20261212045900 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>USAC Night of Champions</title>\n    <desc>USAC Night of Champions -- The Indiana Roof Ballroom \u00b7 Indianapolis, IN. 8:30 PM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n"
  ]
 }
