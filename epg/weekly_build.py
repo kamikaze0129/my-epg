@@ -145,6 +145,18 @@ TVGUIDE_API = ('https://backend.tvguide.com/tvschedules/tvguide/{pid}/web'
 # Keyless route proven 2026-11-06: backend answers the same URL with no
 # apiKey at all (773/773 in the 7-day test). No key is used or needed.
 
+# epg.lat US locals feed (https://epg.lat/files/us.xml.gz): ~4,471 local
+# stations, ~3.8-day window, IDs like WISC-DT.us_locals1, bare call-sign
+# display names. Chris approved 2026-12-12 as a FILL-ONLY source (same
+# redistribution gray area as EPGShare01, accepted by Chris). 101
+# eyeball-verified exact call-sign matches in pubfeed/epglat_matches.json
+# (generated from placeholder-only channels; subchannel traps where the
+# feed main channel is a different network were excluded). Stage 3k runs
+# LAST, after TVP locals + cable, so every curated source wins on overlap;
+# it only fills targets no earlier stage refreshed.
+EPGLAT_URL = 'https://epg.lat/files/us.xml.gz'
+EPGLAT_MATCHES = os.path.join(PUBFEED_DIR, 'epglat_matches.json')
+
 # Event-label injection files (PPV / ESPN+ / FloSports / Fanatiz).
 # Each entry: {epg_channel_id, event_title, start_utc, duration_min_estimated,
 # status}. Future events become programme blocks; never overwrite real data.
@@ -2632,6 +2644,38 @@ def main(argv):
         if tvp_f or tvp_a or cab_f or cab_a:
             log(f"3d6: tvp filled={tvp_f} appended={tvp_a} | "
                 f"cable filled={cab_f} appended={cab_a}")
+
+        # 3k. epg.lat US locals (best-effort; never aborts). FILL-ONLY and
+        # LAST: exact call-sign matches (pubfeed/epglat_matches.json,
+        # verified 2026-12-12 from placeholder-only channels) fill only
+        # targets no earlier stage refreshed, so TVP/TVGuide/cable always
+        # win. Refreshing its own previous fill each build keeps the
+        # ~3.8-day window from decaying; it never displaces another
+        # source's listings.
+        el_raw = json.load(open(EPGLAT_MATCHES)) \
+            if os.path.isfile(EPGLAT_MATCHES) else {}
+        el_matches = {t: (v['feed_channel_id'], 'epglat-us')
+                      for t, v in el_raw.items()
+                      if t in roster and t not in verified_fresh}
+        el_path = fetch_xml_feed(
+            EPGLAT_URL, os.path.join(workdir, 'epglat_us.xml.gz'),
+            'epg.lat US') if el_matches else None
+        if el_path:
+            el_fresh, el_skipped = extract_feed_programmes(
+                el_matches, {'epglat-us': el_path}, cutoff14)
+            for tid, progs in el_fresh.items():
+                if tid not in verified_fresh:
+                    verified_fresh[tid] = progs
+            report['stages']['epglat'] = {
+                'targets': len(el_matches), 'refreshed': len(el_fresh),
+                'fresh_programmes': sum(len(v) for v in el_fresh.values()),
+                'skipped_lt5': len(el_skipped)}
+            log(f"epg.lat: filled {len(el_fresh)} locals "
+                f"({sum(len(v) for v in el_fresh.values())} programmes)")
+        else:
+            report['stages']['epglat'] = {
+                'targets': len(el_matches), 'refreshed': 0,
+                'note': 'no eligible targets or feed download failed'}
 
         # 4. optional provider XML hook for regular channels
         service_progs = load_service_xml(service_xml) if service_xml else {}

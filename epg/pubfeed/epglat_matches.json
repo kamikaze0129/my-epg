@@ -1,0 +1,507 @@
+{
+ "epg-al-mobile-cbs-wkrg-15e6f24c": {
+  "feed_channel_id": "WKRG-DT.us_locals1",
+  "feed_name": "WKRG-DT",
+  "our_name": "AL | Mobile | CBS WKRG"
+ },
+ "epg-al-montgomery-nbc-wsfa-12c83180": {
+  "feed_channel_id": "WSFA-DT.us_locals1",
+  "feed_name": "WSFA-DT",
+  "our_name": "AL | Montgomery | NBC WSFA"
+ },
+ "epg-al-selma-cbs-waka-e59c9def": {
+  "feed_channel_id": "WAKA-DT.us_locals1",
+  "feed_name": "WAKA-DT",
+  "our_name": "AL | Selma | CBS WAKA"
+ },
+ "epg-ar-jonesboro-nbc-kait-2a85243d": {
+  "feed_channel_id": "KAIT-DT.us_locals1",
+  "feed_name": "KAIT-DT",
+  "our_name": "AR | Jonesboro | NBC KAIT"
+ },
+ "epg-ar-little-rock-cbs-kthv-0c0b5e37": {
+  "feed_channel_id": "KTHV-DT.us_locals1",
+  "feed_name": "KTHV-DT",
+  "our_name": "AR | Little Rock | CBS KTHV"
+ },
+ "epg-ar-little-rock-fox-klrt-93b81dfb": {
+  "feed_channel_id": "KLRT-DT.us_locals1",
+  "feed_name": "KLRT-DT",
+  "our_name": "AR | Little Rock | FOX KLRT"
+ },
+ "epg-ar-little-rock-nbc-kark-a02c5050": {
+  "feed_channel_id": "KARK-DT.us_locals1",
+  "feed_name": "KARK-DT",
+  "our_name": "AR | Little Rock | NBC KARK"
+ },
+ "epg-az-tucson-cbs-kold-9033fbcc": {
+  "feed_channel_id": "KOLD-DT.us_locals1",
+  "feed_name": "KOLD-DT",
+  "our_name": "AZ | Tucson | CBS KOLD"
+ },
+ "epg-az-tucson-fox-kmsb-02583daf": {
+  "feed_channel_id": "KMSB-DT.us_locals1",
+  "feed_name": "KMSB-DT",
+  "our_name": "AZ | Tucson | FOX KMSB"
+ },
+ "epg-az-tucson-nbc-kvoa-39431fa7": {
+  "feed_channel_id": "KVOA-DT.us_locals1",
+  "feed_name": "KVOA-DT",
+  "our_name": "AZ | Tucson | NBC KVOA"
+ },
+ "epg-ca-fresno-fox-kmph-b85443f5": {
+  "feed_channel_id": "KMPH-CD.us_locals1",
+  "feed_name": "KMPH-CD",
+  "our_name": "CA | Fresno | FOX KMPH"
+ },
+ "epg-ca-global-durham-chex-dt-2-3747c82d": {
+  "feed_channel_id": "CHEX-DT.us_locals1",
+  "feed_name": "CHEX-DT",
+  "our_name": "CA Global Durham (CHEX-DT-2)"
+ },
+ "epg-ca-salinas-nbc-ksbw-e7975c21": {
+  "feed_channel_id": "KSBW-DT.us_locals1",
+  "feed_name": "KSBW-DT",
+  "our_name": "CA | Salinas | NBC KSBW"
+ },
+ "epg-ca-tva-riviere-du-loup-cimt-76255c59": {
+  "feed_channel_id": "CIMT-DT.us_locals1",
+  "feed_name": "CIMT-DT",
+  "our_name": "CA TVA Riviere-du-Loup (CIMT)"
+ },
+ "epg-ct-new-britain-nbc-wvit-906e8cf1": {
+  "feed_channel_id": "WVIT-DT.us_locals1",
+  "feed_name": "WVIT-DT",
+  "our_name": "CT | New Britain | NBC WVIT"
+ },
+ "epg-fl-fort-myers-cbs-wink-170c13ab": {
+  "feed_channel_id": "WINK-DT.us_locals1",
+  "feed_name": "WINK-DT",
+  "our_name": "FL | Fort Myers | CBS WINK"
+ },
+ "epg-fl-fort-myers-nbc-wbbh-d4af568c": {
+  "feed_channel_id": "WBBH-DT.us_locals1",
+  "feed_name": "WBBH-DT",
+  "our_name": "FL | Fort Myers | NBC WBBH"
+ },
+ "epg-ga-atlanta-cbs-wupa-898682df": {
+  "feed_channel_id": "WUPA-DT.us_locals1",
+  "feed_name": "WUPA-DT",
+  "our_name": "GA | Atlanta | CBS WUPA"
+ },
+ "epg-ia-des-moines-fox-kdsm-bd88c6f9": {
+  "feed_channel_id": "KDSM-DT.us_locals1",
+  "feed_name": "KDSM-DT",
+  "our_name": "IA | Des Moines | FOX KDSM"
+ },
+ "epg-il-cbs-champaign-wcia-923e2e62": {
+  "feed_channel_id": "WCIA-DT.us_locals1",
+  "feed_name": "WCIA-DT",
+  "our_name": "IL |  CBS Champaign | | WCIA"
+ },
+ "epg-la-lafayette-fox-kadn-883df9fb": {
+  "feed_channel_id": "KADN-DT.us_locals1",
+  "feed_name": "KADN-DT",
+  "our_name": "LA | Lafayette | FOX KADN"
+ },
+ "epg-la-telemundo-36-kxtx-dallas-f42d20e5": {
+  "feed_channel_id": "KXTX-DT.us_locals1",
+  "feed_name": "KXTX-DT",
+  "our_name": "LA: Telemundo 36 KXTX Dallas"
+ },
+ "epg-la-univision-36-wqhs-cleveland-fc12ba20": {
+  "feed_channel_id": "WQHS-DT.us_locals1",
+  "feed_name": "WQHS-DT",
+  "our_name": "LA: UNIVISION 36 WQHS CLEVELAND"
+ },
+ "epg-la-univisionnow-univision-wgbo-66-chicago-f099c30e": {
+  "feed_channel_id": "WGBO-DT.us_locals1",
+  "feed_name": "WGBO-DT",
+  "our_name": "LA: UnivisionNow Univision WGBO (66-Chicago)"
+ },
+ "epg-mo-st-louis-fox-ktvi-9eb27a94": {
+  "feed_channel_id": "KTVI-DT.us_locals1",
+  "feed_name": "KTVI-DT",
+  "our_name": "MO | St. Louis | FOX KTVI"
+ },
+ "epg-ms-laurel-nbc-wdam-509872c5": {
+  "feed_channel_id": "WDAM-DT.us_locals1",
+  "feed_name": "WDAM-DT",
+  "our_name": "MS | Laurel | NBC WDAM"
+ },
+ "epg-nc-belmont-fox-wjzy-68cccbd9": {
+  "feed_channel_id": "WJZY-DT.us_locals1",
+  "feed_name": "WJZY-DT",
+  "our_name": "NC | Belmont | FOX WJZY"
+ },
+ "epg-ny-new-york-cbs-wcbs-2564111b": {
+  "feed_channel_id": "WCBS-DT.us_locals1",
+  "feed_name": "WCBS-DT",
+  "our_name": "NY | New York | CBS WCBS"
+ },
+ "epg-ny-new-york-fox-wnyw-14aa72a3": {
+  "feed_channel_id": "WNYW-DT.us_locals1",
+  "feed_name": "WNYW-DT",
+  "our_name": "NY | New York | FOX WNYW"
+ },
+ "epg-ny-new-york-nbc-wnbc-bf226d40": {
+  "feed_channel_id": "WNBC-DT.us_locals1",
+  "feed_name": "WNBC-DT",
+  "our_name": "NY | New York | NBC WNBC"
+ },
+ "epg-ny-plattsburgh-nbc-wptz-e4099274": {
+  "feed_channel_id": "WPTZ-DT.us_locals1",
+  "feed_name": "WPTZ-DT",
+  "our_name": "NY | Plattsburgh | NBC WPTZ"
+ },
+ "epg-oh-toledo-cbs-wtol-22345b78": {
+  "feed_channel_id": "WTOL-DT.us_locals1",
+  "feed_name": "WTOL-DT",
+  "our_name": "OH | Toledo | CBS WTOL"
+ },
+ "epg-oh-toledo-fox-wupw-1c6a979d": {
+  "feed_channel_id": "WUPW-DT.us_locals1",
+  "feed_name": "WUPW-DT",
+  "our_name": "OH | Toledo | FOX WUPW"
+ },
+ "epg-oh-toledo-nbc-wnwo-77bceef1": {
+  "feed_channel_id": "WNWO-DT.us_locals1",
+  "feed_name": "WNWO-DT",
+  "our_name": "OH | Toledo | NBC WNWO"
+ },
+ "epg-or-eugene-nbc-kmtr-ed61e1ba": {
+  "feed_channel_id": "KMTR-DT.us_locals1",
+  "feed_name": "KMTR-DT",
+  "our_name": "OR | Eugene | NBC KMTR"
+ },
+ "epg-or-portland-fox-kptv-6cdb13ce": {
+  "feed_channel_id": "KPTV-DT.us_locals1",
+  "feed_name": "KPTV-DT",
+  "our_name": "OR | Portland | FOX KPTV"
+ },
+ "epg-sc-greenville-nbc-wyff-e34728b9": {
+  "feed_channel_id": "WYFF-DT.us_locals1",
+  "feed_name": "WYFF-DT",
+  "our_name": "SC | Greenville | NBC WYFF"
+ },
+ "epg-sc-spartanburg-cbs-wspa-e8a94f2f": {
+  "feed_channel_id": "WSPA-DT.us_locals1",
+  "feed_name": "WSPA-DT",
+  "our_name": "SC | Spartanburg | CBS WSPA"
+ },
+ "epg-tn-knoxville-cbs-wvlt-d2bb1ff6": {
+  "feed_channel_id": "WVLT-DT.us_locals1",
+  "feed_name": "WVLT-DT",
+  "our_name": "TN | Knoxville | CBS WVLT"
+ },
+ "epg-tn-knoxville-fox-wtnz-a9c993a3": {
+  "feed_channel_id": "WTNZ-DT.us_locals1",
+  "feed_name": "WTNZ-DT",
+  "our_name": "TN | Knoxville | FOX WTNZ"
+ },
+ "epg-tn-knoxville-nbc-wbir-600cef8b": {
+  "feed_channel_id": "WBIR-DT.us_locals1",
+  "feed_name": "WBIR-DT",
+  "our_name": "TN | Knoxville | NBC WBIR"
+ },
+ "epg-tn-va-tri-cities-cbs-wjhl-97bcb171": {
+  "feed_channel_id": "WJHL-DT.us_locals1",
+  "feed_name": "WJHL-DT",
+  "our_name": "TN-VA | Tri-Cities | CBS WJHL"
+ },
+ "epg-tx-san-antonio-nbc-woai-c75791d9": {
+  "feed_channel_id": "WOAI-DT.us_locals1",
+  "feed_name": "WOAI-DT",
+  "our_name": "TX | San Antonio | NBC WOAI"
+ },
+ "epg-usa-nbc-8-kait-jonesboro-d2228519": {
+  "feed_channel_id": "KAIT-DT.us_locals1",
+  "feed_name": "KAIT-DT",
+  "our_name": "USA NBC 8 KAIT JONESBORO"
+ },
+ "epg-va-charlottesville-nbc-wvir-a6ad9b96": {
+  "feed_channel_id": "WVIR-CD.us_locals1",
+  "feed_name": "WVIR-CD",
+  "our_name": "VA | Charlottesville | NBC WVIR"
+ },
+ "epg-va-portsmouth-nbc-wavy-11a03878": {
+  "feed_channel_id": "WAVY-DT.us_locals1",
+  "feed_name": "WAVY-DT",
+  "our_name": "VA | Portsmouth | NBC WAVY"
+ },
+ "epg-va-richmond-nbc-wwbt-703e4e38": {
+  "feed_channel_id": "WWBT-DT.us_locals1",
+  "feed_name": "WWBT-DT",
+  "our_name": "VA | Richmond | NBC WWBT"
+ },
+ "epg-va-roanoke-cbs-wdbj-6d3a0c0f": {
+  "feed_channel_id": "WDBJ-DT.us_locals1",
+  "feed_name": "WDBJ-DT",
+  "our_name": "VA | Roanoke | CBS WDBJ"
+ },
+ "epg-va-roanoke-fox-wfxr-dd22484a": {
+  "feed_channel_id": "WFXR-DT.us_locals1",
+  "feed_name": "WFXR-DT",
+  "our_name": "VA | Roanoke | FOX WFXR"
+ },
+ "epg-va-roanoke-nbc-wsls-bc7196ed": {
+  "feed_channel_id": "WSLS-DT.us_locals1",
+  "feed_name": "WSLS-DT",
+  "our_name": "VA | Roanoke | NBC WSLS"
+ },
+ "epg-va-virginia-beach-fox-wvbt-ab657b26": {
+  "feed_channel_id": "WVBT-DT.us_locals1",
+  "feed_name": "WVBT-DT",
+  "our_name": "VA | Virginia Beach | FOX WVBT"
+ },
+ "epg-virgin-islands-charlotte-amalie-nbc-wvgn-173ffc4e": {
+  "feed_channel_id": "WVGN-LD.us_locals1",
+  "feed_name": "WVGN-LD",
+  "our_name": "Virgin Islands | Charlotte Amalie | NBC WVGN"
+ },
+ "epg-vt-burlington-cbs-wcax-07ad25a4": {
+  "feed_channel_id": "WCAX-DT.us_locals1",
+  "feed_name": "WCAX-DT",
+  "our_name": "VT | Burlington | CBS WCAX"
+ },
+ "epg-vt-burlington-fox-wfff-241f251f": {
+  "feed_channel_id": "WFFF-DT.us_locals1",
+  "feed_name": "WFFF-DT",
+  "our_name": "VT | Burlington | FOX WFFF"
+ },
+ "epg-wa-spokane-cbs-krem-ca620746": {
+  "feed_channel_id": "KREM-DT.us_locals1",
+  "feed_name": "KREM-DT",
+  "our_name": "WA | Spokane | CBS KREM"
+ },
+ "epg-wa-spokane-nbc-khq-69d10910": {
+  "feed_channel_id": "KHQ-DT.us_locals1",
+  "feed_name": "KHQ-DT",
+  "our_name": "WA | Spokane | NBC KHQ"
+ },
+ "epg-wa-tacoma-cw-kstw-36baed75": {
+  "feed_channel_id": "KSTW-DT.us_locals1",
+  "feed_name": "KSTW-DT",
+  "our_name": "WA | Tacoma | CW KSTW"
+ },
+ "epg-wa-yakima-cbs-kima-ef6f241d": {
+  "feed_channel_id": "KIMA-DT.us_locals1",
+  "feed_name": "KIMA-DT",
+  "our_name": "WA | Yakima | CBS KIMA"
+ },
+ "epg-wa-yakima-fox-kcyu-d1118598": {
+  "feed_channel_id": "KCYU-DT.us_locals1",
+  "feed_name": "KCYU-DT",
+  "our_name": "WA | Yakima | FOX KCYU"
+ },
+ "epg-wa-yakima-nbc-kndo-99d2092e": {
+  "feed_channel_id": "KNDO-DT.us_locals1",
+  "feed_name": "KNDO-DT",
+  "our_name": "WA | Yakima | NBC KNDO"
+ },
+ "epg-wi-green-bay-cbs-wfrv-62ef40d7": {
+  "feed_channel_id": "WFRV-DT.us_locals1",
+  "feed_name": "WFRV-DT",
+  "our_name": "WI | Green Bay | CBS WFRV"
+ },
+ "epg-wi-la-crosse-cbs-wkbt-a35b296a": {
+  "feed_channel_id": "WKBT-DT.us_locals1",
+  "feed_name": "WKBT-DT",
+  "our_name": "WI | La Crosse | CBS WKBT"
+ },
+ "epg-wi-la-crosse-fox-wlax-9532ac6f": {
+  "feed_channel_id": "WLAX-DT.us_locals1",
+  "feed_name": "WLAX-DT",
+  "our_name": "WI | La Crosse | FOX WLAX"
+ },
+ "epg-wi-madison-cbs-wisc-ce5c5fd5": {
+  "feed_channel_id": "WISC-DT.us_locals1",
+  "feed_name": "WISC-DT",
+  "our_name": "WI | Madison | CBS WISC"
+ },
+ "epg-wi-madison-nbc-wmtv-ffb08481": {
+  "feed_channel_id": "WMTV-DT.us_locals1",
+  "feed_name": "WMTV-DT",
+  "our_name": "WI | Madison | NBC WMTV"
+ },
+ "epg-wv-clarksburg-nbc-wboy-4fe60a92": {
+  "feed_channel_id": "WBOY-DT.us_locals1",
+  "feed_name": "WBOY-DT",
+  "our_name": "WV | Clarksburg | NBC WBOY"
+ },
+ "epg-wv-huntington-nbc-wsaz-ce83fc7c": {
+  "feed_channel_id": "WSAZ-DT.us_locals1",
+  "feed_name": "WSAZ-DT",
+  "our_name": "WV | Huntington | NBC WSAZ"
+ },
+ "globaldurham.ca": {
+  "feed_channel_id": "CHEX-DT.us_locals1",
+  "feed_name": "CHEX-DT",
+  "our_name": "CA Global Durham (CHEX-DT-2)"
+ },
+ "m3u-ca-fresno-nbc-ksee": {
+  "feed_channel_id": "KSEE-DT.us_locals1",
+  "feed_name": "KSEE-DT",
+  "our_name": "CA | Fresno | NBC KSEE"
+ },
+ "m3u-ca-santa-maria-cbs-kcoy": {
+  "feed_channel_id": "KCOY-DT.us_locals1",
+  "feed_name": "KCOY-DT",
+  "our_name": "CA | Santa Maria | CBS KCOY"
+ },
+ "m3u-cbs-kolr-springfield": {
+  "feed_channel_id": "KOLR-DT.us_locals1",
+  "feed_name": "KOLR-DT",
+  "our_name": "CBS KOLR Springfield"
+ },
+ "m3u-ga-atlanta-cbs-wupa": {
+  "feed_channel_id": "WUPA-DT.us_locals1",
+  "feed_name": "WUPA-DT",
+  "our_name": "GA | Atlanta | CBS WUPA"
+ },
+ "m3u-ia-sioux-city-telemundo-kbwf": {
+  "feed_channel_id": "KBWF-LD.us_locals1",
+  "feed_name": "KBWF-LD",
+  "our_name": "IA | Sioux City | Telemundo KBWF"
+ },
+ "m3u-la-telemundo-36-kxtx-dallas": {
+  "feed_channel_id": "KXTX-DT.us_locals1",
+  "feed_name": "KXTX-DT",
+  "our_name": "LA: Telemundo 36 KXTX Dallas"
+ },
+ "m3u-la-telemundo-harlingen-ktlm": {
+  "feed_channel_id": "KTLM-DT.us_locals1",
+  "feed_name": "KTLM-DT",
+  "our_name": "LA: TELEMUNDO HARLINGEN (KTLM)"
+ },
+ "m3u-la-telemundo-ktaz-phoenix": {
+  "feed_channel_id": "KTAZ-DT.us_locals1",
+  "feed_name": "KTAZ-DT",
+  "our_name": "LA: TELEMUNDO KTAZ PHOENIX"
+ },
+ "m3u-la-telemundo-ktmd-houston": {
+  "feed_channel_id": "KTMD-DT.us_locals1",
+  "feed_name": "KTMD-DT",
+  "our_name": "LA: TELEMUNDO KTMD HOUSTON"
+ },
+ "m3u-la-telemundo-new-york-wnju": {
+  "feed_channel_id": "WNJU-DT.us_locals1",
+  "feed_name": "WNJU-DT",
+  "our_name": "LA: TELEMUNDO NEW YORK (WNJU)"
+ },
+ "m3u-la-telemundo-wktb-atlanta": {
+  "feed_channel_id": "WKTB-CD.us_locals1",
+  "feed_name": "WKTB-CD",
+  "our_name": "LA: Telemundo (WKTB) Atlanta"
+ },
+ "m3u-la-univision-36-wqhs-cleveland": {
+  "feed_channel_id": "WQHS-DT.us_locals1",
+  "feed_name": "WQHS-DT",
+  "our_name": "LA: UNIVISION 36 WQHS CLEVELAND"
+ },
+ "m3u-la-univision-el-paso-kint": {
+  "feed_channel_id": "KINT-DT.us_locals1",
+  "feed_name": "KINT-DT",
+  "our_name": "LA: Univision El Paso KINT"
+ },
+ "m3u-la-univisionnow-univision-wgbo-66chicago": {
+  "feed_channel_id": "WGBO-DT.us_locals1",
+  "feed_name": "WGBO-DT",
+  "our_name": "LA: UnivisionNow Univision WGBO (66-Chicago)"
+ },
+ "m3u-la-univisionnow-univision-wxtv-41paterson": {
+  "feed_channel_id": "WXTV-DT.us_locals1",
+  "feed_name": "WXTV-DT",
+  "our_name": "La: UnivisionNow: Univision WXTV (41-Paterson)*"
+ },
+ "m3u-nbc-kytv-springfield": {
+  "feed_channel_id": "KYTV-DT.us_locals1",
+  "feed_name": "KYTV-DT",
+  "our_name": "NBC KYTV Springfield"
+ },
+ "m3u-sd-sioux-falls-fox-kttw": {
+  "feed_channel_id": "KTTW-DT.us_locals1",
+  "feed_name": "KTTW-DT",
+  "our_name": "SD | Sioux Falls | FOX KTTW"
+ },
+ "m3u-tnva-tricities-cbs-wjhl": {
+  "feed_channel_id": "WJHL-DT.us_locals1",
+  "feed_name": "WJHL-DT",
+  "our_name": "TN-VA | Tri-Cities | CBS WJHL"
+ },
+ "m3u-tnva-tricities-nbc-wcyb": {
+  "feed_channel_id": "WCYB-DT.us_locals1",
+  "feed_name": "WCYB-DT",
+  "our_name": "TN-VA | Tri-Cities | NBC WCYB"
+ },
+ "m3u-tx-harlingen-cbs-kgbt": {
+  "feed_channel_id": "KGBT-DT.us_locals1",
+  "feed_name": "KGBT-DT",
+  "our_name": "TX | Harlingen | CBS KGBT"
+ },
+ "m3u-us-abc-3-kota-rapid-city": {
+  "feed_channel_id": "KOTA-DT.us_locals1",
+  "feed_name": "KOTA-DT",
+  "our_name": "US ABC 3 (KOTA) Rapid City"
+ },
+ "m3u-us-cbs-18-wlfidt-lafayette": {
+  "feed_channel_id": "WLFI-DT.us_locals1",
+  "feed_name": "WLFI-DT",
+  "our_name": "US CBS 18 WLFI-DT Lafayette"
+ },
+ "m3u-us-cbs-7-wtrf-wheeling": {
+  "feed_channel_id": "WTRF-DT.us_locals1",
+  "feed_name": "WTRF-DT",
+  "our_name": "US CBS 7 (WTRF) Wheeling"
+ },
+ "m3u-us-cw-25-wcww-south-bendelkhart-area": {
+  "feed_channel_id": "WCWW-LD.us_locals1",
+  "feed_name": "WCWW-LD",
+  "our_name": "US CW 25 (WCWW) South Bend/Elkhart Area"
+ },
+ "m3u-us-cw-4-kron-san-francisco": {
+  "feed_channel_id": "KRON-DT.us_locals1",
+  "feed_name": "KRON-DT",
+  "our_name": "US CW 4 (KRON) San Francisco"
+ },
+ "m3u-usa-cbs-7-jackson-tennessee-wbbj": {
+  "feed_channel_id": "WBBJ-DT.us_locals1",
+  "feed_name": "WBBJ-DT",
+  "our_name": "USA CBS 7 Jackson Tennessee WBBJ"
+ },
+ "m3u-uss-pbs-21-wvia-scranton": {
+  "feed_channel_id": "WVIA-DT.us_locals1",
+  "feed_name": "WVIA-DT",
+  "our_name": "USS PBS 21 (WVIA) Scranton"
+ },
+ "m3u-virgin-islands-charlotte-amalie-nbc-wvgn": {
+  "feed_channel_id": "WVGN-LD.us_locals1",
+  "feed_name": "WVGN-LD",
+  "our_name": "Virgin Islands | Charlotte Amalie | NBC WVGN"
+ },
+ "m3u-wi-madison-cbs-wisc": {
+  "feed_channel_id": "WISC-DT.us_locals1",
+  "feed_name": "WISC-DT",
+  "our_name": "WI | Madison | CBS WISC"
+ },
+ "stream-517790": {
+  "feed_channel_id": "KTUU-DT.us_locals1",
+  "feed_name": "KTUU-DT",
+  "our_name": "USA NBC 2 KTUU Anchorage"
+ },
+ "stream-648020": {
+  "feed_channel_id": "KATH-LD.us_locals1",
+  "feed_name": "KATH-LD",
+  "our_name": "AK Juneau-Douglas NBC KATH"
+ },
+ "stream-648677": {
+  "feed_channel_id": "KTUU-DT.us_locals1",
+  "feed_name": "KTUU-DT",
+  "our_name": "USA NBC2 KTUU Anchorage"
+ },
+ "tva.ca": {
+  "feed_channel_id": "CIMT-DT.us_locals1",
+  "feed_name": "CIMT-DT",
+  "our_name": "CA TVA Riviere-du-Loup (CIMT)"
+ }
+}
