@@ -1,18 +1,18 @@
 {
  "_meta": {
-  "valid_until_utc": "2026-12-13T23:30:00+00:00",
-  "generated_utc": "2026-12-13T11:56:07.509367+00:00",
+  "valid_until_utc": "2026-12-18T05:00:00+00:00",
+  "generated_utc": "2026-12-14T11:56:02.625285+00:00",
   "source": "ESPN scoreboard API, womens-college-volleyball (auto)",
   "note": "Upcoming Big Ten volleyball -> BIG10+ 01-24 in chronological order, cycling. Channel->game mapping is best-effort: the provider assigns events opaquely. Keys are logical IDs; the builder resolves each number to the actual roster ID."
  },
  "m3u-big10-01": [
-  "  <programme start=\"20261213180000 +0000\" stop=\"20261213200000 +0000\" channel=\"m3u-big10-01\">\n    <title>Volleyball (W): Wisconsin Badgers at Kentucky Wildcats</title>\n    <desc>Wisconsin Badgers at Kentucky Wildcats. First serve 2:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261217233000 +0000\" stop=\"20261218013000 +0000\" channel=\"m3u-big10-01\">\n    <title>Volleyball (W): Penn State Nittany Lions at Louisville Cardinals</title>\n    <desc>Penn State Nittany Lions at Louisville Cardinals. First serve 7:30 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ],
  "_display_names": {
-  "m3u-big10-01": "BIG10+ 01: Volleyball (W) Wisconsin Badgers at Kentucky Wildcats Sun @ Dec 13 2:00PM ET",
-  "m3u-big10-02": "BIG10+ 02: Volleyball (W) Penn State Nittany Lions at Nebraska Cornhuskers Sun @ Dec 13 4:30PM ET"
+  "m3u-big10-01": "BIG10+ 01: Volleyball (W) Penn State Nittany Lions at Louisville Cardinals Thu @ Dec 17 7:30PM ET",
+  "m3u-big10-02": "BIG10+ 02: Volleyball (W) Wisconsin Badgers at Pittsburgh Panthers Thu @ Dec 17 10:00PM ET"
  },
  "m3u-big10-02": [
-  "  <programme start=\"20261213203000 +0000\" stop=\"20261213223000 +0000\" channel=\"m3u-big10-02\">\n    <title>Volleyball (W): Penn State Nittany Lions at Nebraska Cornhuskers</title>\n    <desc>Penn State Nittany Lions at Nebraska Cornhuskers. First serve 4:30 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
+  "  <programme start=\"20261218020000 +0000\" stop=\"20261218040000 +0000\" channel=\"m3u-big10-02\">\n    <title>Volleyball (W): Wisconsin Badgers at Pittsburgh Panthers</title>\n    <desc>Wisconsin Badgers at Pittsburgh Panthers. First serve 10:00 PM ET.</desc>\n    <category>Sports</category>\n    <category>Volleyball</category>\n  </programme>\n"
  ]
 }
