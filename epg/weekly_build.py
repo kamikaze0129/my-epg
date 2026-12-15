@@ -273,6 +273,9 @@ ROSTER_ADDITIONS = {  # target_id: display_name (icon filled by icon stages)
     'm3u-usa-wnba-13': 'USA WNBA 13:',
     'm3u-usa-wnba-14': 'USA WNBA 14:',
     'm3u-usa-wnba-15': 'USA WNBA 15:',
+    # Soundscape 2026-12-15 (Chris): no guide entry; same Music Choice
+    # logo as the rest via GENERIC_ICON_RULES below.
+    'm3u-usa-music-choice-video-soundscape': 'USA Music Choice Video Soundscape',
 }
 
 # Display-name disambiguation for channels that share a name with another
@@ -1931,6 +1934,8 @@ GENERIC_ICON_RULES = [
     ('prefix', 'm3u-usa-mlb-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/mlb-extra-innings.png'),
     ('regex', r'(?:m3u|epg)-usa-nhl-\d+', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/nhl-center-ice.png'),
     ('prefix', 'm3u-usa-soccer', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/mls-direct-kick.png'),
+    ('prefix', 'm3u-usa-music-choice', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/music%20choice.png'),
+    ('prefix', 'epg-usa-music-choice', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/music%20choice.png'),
     ('prefix', 'm3u-usa-ppv', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/ppv%20live.png'),
 ]
 
