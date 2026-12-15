@@ -215,6 +215,41 @@ ROSTER_ADDITIONS = {  # target_id: display_name (icon filled by icon stages)
     'bloomberg.us': 'USA Bloomberg TV',
     'fs1.us': 'USA FS1',
     'mgmplus.us': 'USA MGM+',
+    # Logo batch 2026-12-15 (Chris): playlist channels missing from roster,
+    # display names exact to playlist; icons via chris_icon_urls.json.
+    'm3u-usa-ncaaf-01': 'NCAAF 01:',
+    'm3u-usa-ncaaf-02': 'NCAAF 02:',
+    'm3u-usa-ncaaf-03': 'NCAAF 03:',
+    'm3u-usa-ncaaf-04': 'NCAAF 04:',
+    'm3u-usa-ncaaf-05': 'NCAAF 05:',
+    'm3u-usa-ncaaf-06': 'NCAAF 06:',
+    'm3u-usa-ncaaf-07': 'NCAAF 07:',
+    'm3u-usa-ncaaf-08': 'NCAAF 08:',
+    'm3u-usa-ncaaf-09': 'NCAAF 09:',
+    'm3u-usa-ncaaf-10': 'NCAAF 10:',
+    'm3u-usa-paramount-plus-01': 'Paramount+ 01',
+    'm3u-usa-paramount-plus-02': 'Paramount+ 02',
+    'm3u-usa-paramount-plus-03': 'Paramount+ 03',
+    'm3u-usa-paramount-plus-04': 'Paramount+ 04',
+    'm3u-usa-paramount-plus-05': 'Paramount+ 05',
+    'm3u-usa-paramount-plus-06': 'Paramount+ 06',
+    'm3u-usa-paramount-plus-07': 'Paramount+ 07',
+    'm3u-usa-paramount-plus-08': 'Paramount+ 08',
+    'm3u-usa-paramount-plus-09': 'Paramount+ 09',
+    'm3u-usa-paramount-plus-10': 'Paramount+ 10',
+    'm3u-usa-paramount-plus-11': 'Paramount+ 11',
+    'm3u-usa-paramount-plus-12': 'Paramount+ 12',
+    'm3u-usa-paramount-plus-13': 'Paramount+ 13',
+    'm3u-usa-paramount-plus-14': 'Paramount+ 14',
+    'm3u-247-on-the-buses': 'On the Buses',
+    'm3u-247-quincy-me': 'Quincy, M.E.',
+    'beinsports3.us': 'USA BeIN Sports 3',
+    'm3u-usa-msg-western-new-york': 'USA MSG Western New York',
+    'm3u-usa-msgsn-zone3': 'USA MSGSN (Zone3)',
+    'wmyd.us': 'USA MyNetworkTV 20 (WMYD) Detroit',
+    'wbra.us': 'USA PBS 15 (WBRA) Blue Ridge',
+    'm3u-usa-scripps-sports-network': 'USA Scripps Sports Network',
+    'm3u-usa-nhl-carolina-hurricanes': 'USA NHL Carolina Hurricanes',
 }
 
 # Display-name disambiguation for channels that share a name with another
@@ -1851,13 +1886,25 @@ def drop_shared_id_channels(out_path):
 
 
 GENERIC_ICON_RULES = [
-    # Chris's standing generic-logo rulings (2026-10-22). Event-slot channels
-    # get brand-new per-event IDs every week, so the static chris_icon_urls
-    # layer can never cover future slots; these rules can.
-    ('prefix', 'm3u-usa-mlb-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/mlb.png'),
+    # Chris's standing generic-logo rulings (2026-10-22, expanded 2026-12-15
+    # logo batch). Event-slot channels get brand-new per-event IDs every
+    # week, so the static chris_icon_urls layer can never cover future
+    # slots; these rules can. First match wins.
+    ('prefix', 'm3u-usa-nhl-carolina-hurricanes', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/carolina-hurricanes.png'),
+    ('prefix', 'm3u-milb-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/milb-tv.png'),
+    ('prefix', 'm3u-big10-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/big10-plus.png'),
+    ('prefix', 'm3u-usa-ncaaf-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/ncaa-football.png'),
+    ('prefix', 'm3u-usa-paramount-plus-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/paramount-plus.png'),
+    ('prefix', 'm3u-paramount-original', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/paramount-plus.png'),
+    ('prefix', 'm3u-247-paramount-original', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/paramount-plus.png'),
+    ('prefix', 'm3u-usa-nba-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/nba-league-pass.png'),
+    ('prefix', 'm3u-usa-wnba-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/wnba-league-pass.png'),
+    ('prefix', 'm3u-usa-nfl-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/nfl-sunday-ticket.png'),
+    ('prefix', 'epg-usa-nfl-sunday-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/nfl-sunday-ticket.png'),
+    ('prefix', 'm3u-usa-mlb-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/mlb-extra-innings.png'),
+    ('prefix', 'm3u-usa-nhl-', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/nhl-center-ice.png'),
+    ('prefix', 'm3u-usa-soccer', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/mls-direct-kick.png'),
     ('prefix', 'm3u-usa-ppv', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/ppv%20live.png'),
-    ('prefix', 'm3u-usa-soccer', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/mls.png'),
-    ('regex', r'^m3u-usa-nfl-sunday-70[67](-|$)', 'https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/epg/logos/chris-custom/chris-nfl-sunday-ticket.png'),
 ]
 
 
