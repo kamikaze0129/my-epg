@@ -17,6 +17,7 @@ import json
 import os
 import re
 import sys
+import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from xml.sax.saxutils import escape, quoteattr
@@ -207,18 +208,37 @@ def main():
             print(f"      rehosted logos: rewrote {n_rh} 24/7 icons to GitHub URLs",
                   flush=True)
 
-    # 2026-10-02: serve all GitHub-hosted logos via jsDelivr CDN — TiviMate
-    # does not reliably load raw.githubusercontent.com.
-    _old = "https://raw.githubusercontent.com/kamikaze0129/my-epg/main/"
-    _new = "https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/"
+    # Logo CDN (2026-12-15): GitHub Pages when live, else jsDelivr.
+    # jsDelivr 403s uncached files (repo package >50MB); Pages gh-pages
+    # branch mirrors epg/logos. Probe prevents shipping dead URLs before
+    # Pages is enabled in repo settings. Raw is not used (TiviMate,
+    # 2026-10-01).
+    _pages = "https://kamikaze0129.github.io/my-epg/"
+    _prefixes = ("https://raw.githubusercontent.com/kamikaze0129/my-epg/main/",
+                 "https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/",
+                 _pages)
+    try:
+        _req = urllib.request.Request(
+            _pages + "epg/logos/aande.us.png",
+            headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(_req, timeout=20) as _resp:
+            _live = _resp.status == 200 and \
+                _resp.headers.get_content_type().startswith("image/")
+    except Exception:
+        _live = False
+    _new = _pages if _live else _prefixes[1]
     n_cdn = 0
     for e in manifest:
         ic = e.get("icon")
-        if ic and ic.startswith(_old):
-            e["icon"] = _new + ic[len(_old):]
-            n_cdn += 1
-    if n_cdn:
-        print(f"      jsdelivr: rewrote {n_cdn} 24/7 icons to CDN URLs", flush=True)
+        if not ic:
+            continue
+        for _old in _prefixes:
+            if ic.startswith(_old):
+                e["icon"] = _new + ic[len(_old):]
+                n_cdn += 1
+                break
+    print(f"      logo-cdn: target={_new} rewrote {n_cdn} 24/7 icons",
+          flush=True)
 
     anchor = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
     end = anchor + timedelta(days=args.days)

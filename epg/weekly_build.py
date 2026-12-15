@@ -1808,23 +1808,56 @@ def apply_rehosted_logos(roster):
     return n
 
 
-# 2026-10-02: serve all GitHub-hosted logos via jsDelivr CDN — TiviMate
-# does not reliably load raw.githubusercontent.com. Runs after the rehost
-# map so already-migrated raw URLs get rewritten too.
-JSDELIVR_OLD_PREFIX = "https://raw.githubusercontent.com/kamikaze0129/my-epg/main/"
-JSDELIVR_NEW_PREFIX = "https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/"
+# Logo CDN (2026-12-15): jsDelivr 403s uncached files because the my-epg
+# repo package exceeds its 50MB limit (repo ~981MB, logos ~789MB).
+# GitHub Pages (gh-pages branch = epg/logos only, mirrored from main by
+# sync_pages_logos.py) is the replacement CDN. Pages must be enabled once
+# in repo Settings > Pages (deploy from gh-pages branch); the stored token
+# cannot enable it (403). Until then, and if Pages ever goes down, the
+# build-time probe below falls back to jsDelivr so no build ships dead
+# icon URLs. TiviMate does not reliably load raw.githubusercontent.com
+# (2026-10-01), so raw is not used. Runs after the rehost map.
+LOGO_RAW_PREFIX = "https://raw.githubusercontent.com/kamikaze0129/my-epg/main/"
+LOGO_JSDELIVR_PREFIX = "https://cdn.jsdelivr.net/gh/kamikaze0129/my-epg@main/"
+LOGO_PAGES_PREFIX = "https://kamikaze0129.github.io/my-epg/"
+LOGO_CDN_PREFIXES = (LOGO_RAW_PREFIX, LOGO_JSDELIVR_PREFIX, LOGO_PAGES_PREFIX)
+LOGO_CDN_TARGET = LOGO_JSDELIVR_PREFIX  # set by apply_logo_cdn probe
 
-def apply_jsdelivr_cdn(roster):
-    """Rewrite any kamikaze0129/my-epg raw.githubusercontent.com icon URLs
-    to the jsDelivr CDN equivalent. Returns the number rewritten."""
+def _pages_logo_live():
+    """True when GitHub Pages serves a known logo (200 + image type)."""
+    url = LOGO_PAGES_PREFIX + "epg/logos/aande.us.png"
+    try:
+        req = urllib.request.Request(url, method="GET",
+                                     headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return resp.status == 200 and \
+                resp.headers.get_content_type().startswith("image/")
+    except Exception:
+        return False
+
+def apply_logo_cdn(roster):
+    """Rewrite kamikaze0129/my-epg icon URLs (raw/jsDelivr/Pages forms)
+    to GitHub Pages when live, else jsDelivr. Returns (rewritten, target)."""
+    global LOGO_CDN_TARGET
+    LOGO_CDN_TARGET = LOGO_PAGES_PREFIX if _pages_logo_live() \
+        else LOGO_JSDELIVR_PREFIX
     n = 0
     for cid, (name, icon) in list(roster.items()):
-        if icon and icon.startswith(JSDELIVR_OLD_PREFIX):
-            roster[cid] = (name, JSDELIVR_NEW_PREFIX + icon[len(JSDELIVR_OLD_PREFIX):])
-            n += 1
-    if n:
-        log(f"jsdelivr: rewrote {n} roster icons to CDN URLs")
-    return n
+        if not icon:
+            continue
+        for prefix in LOGO_CDN_PREFIXES:
+            if icon.startswith(prefix):
+                new = LOGO_CDN_TARGET + icon[len(prefix):]
+                if new != icon:
+                    roster[cid] = (name, new)
+                    n += 1
+                break
+    log(f"logo-cdn: target={LOGO_CDN_TARGET} rewrote {n} roster icons")
+    return n, LOGO_CDN_TARGET
+
+# Back-compat alias (older callers/tests).
+def apply_jsdelivr_cdn(roster):
+    return apply_logo_cdn(roster)[0]
 
 
 def ensure_icons(out_path, roster):
@@ -1949,6 +1982,8 @@ def ensure_generic_icons(out_path):
     """
     def want(cid):
         for kind, pat, url in GENERIC_ICON_RULES:
+            url = LOGO_CDN_TARGET + url[len(LOGO_JSDELIVR_PREFIX):] \
+                if url.startswith(LOGO_JSDELIVR_PREFIX) else url
             if kind == 'prefix' and cid.startswith(pat):
                 return url
             if kind == 'regex' and re.match(pat, cid):
@@ -2776,9 +2811,10 @@ def main(argv):
         n_rehost = apply_rehosted_logos(roster)
         report['stages']['rehosted_logos'] = {'rewritten': n_rehost}
 
-        # 4d. 2026-10-02: serve all GitHub-hosted logos via jsDelivr CDN.
-        n_cdn = apply_jsdelivr_cdn(roster)
-        report['stages']['jsdelivr_cdn'] = {'rewritten': n_cdn}
+        # 4d. Logo CDN: GitHub Pages when live, else jsDelivr (2026-12-15).
+        n_cdn, cdn_target = apply_logo_cdn(roster)
+        report['stages']['logo_cdn'] = {'rewritten': n_cdn,
+                                        'target': cdn_target}
 
         # 5. build
         anchor = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0)
