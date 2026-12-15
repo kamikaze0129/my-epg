@@ -503,5 +503,10 @@
   "feed_channel_id": "CIMT-DT.us_locals1",
   "feed_name": "CIMT-DT",
   "our_name": "CA TVA Riviere-du-Loup (CIMT)"
+ },
+ "wmyd.us": {
+  "feed_channel_id": "WMYD-DT.us_locals1",
+  "feed_name": "WMYD-DT",
+  "our_name": "USA MyNetworkTV 20 (WMYD) Detroit"
  }
 }
