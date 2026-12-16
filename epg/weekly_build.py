@@ -276,6 +276,13 @@ ROSTER_ADDITIONS = {  # target_id: display_name (icon filled by icon stages)
     # Soundscape 2026-12-15 (Chris): no guide entry; same Music Choice
     # logo as the rest via GENERIC_ICON_RULES below.
     'm3u-usa-music-choice-video-soundscape': 'USA Music Choice Video Soundscape',
+    # Cinemax multiplex additions (2026-12-16, Chris): not in guide before.
+    # en Español schedule via WBD max-latino-east (cable updater);
+    # MovieMax/ThrillerMax are discontinued multiplex channels with no
+    # schedule source anywhere -- honest placeholder, logo wired.
+    'moviemax.us': 'USA Cinemax MovieMax',
+    'thrillermax.us': 'USA Cinemax ThrillerMax',
+    'cinemaxespanol.us': 'USA Cinemax en Español',
 }
 
 # Display-name disambiguation for channels that share a name with another
