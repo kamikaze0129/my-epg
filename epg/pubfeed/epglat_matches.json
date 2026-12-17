@@ -1,4 +1,9 @@
 {
+ "KAET": {
+  "feed_channel_id": "KAET-DT.us_locals1",
+  "feed_name": "KAET-DT",
+  "our_name": "USA PBS PHOENIX"
+ },
  "epg-al-mobile-cbs-wkrg-15e6f24c": {
   "feed_channel_id": "WKRG-DT.us_locals1",
   "feed_name": "WKRG-DT",
@@ -109,10 +114,30 @@
   "feed_name": "KXTX-DT",
   "our_name": "LA: Telemundo 36 KXTX Dallas"
  },
+ "epg-la-telemundo-7-san-diego-hd-9ac9e085": {
+  "feed_channel_id": "KUAN-LD.us_locals1",
+  "feed_name": "KUAN-LD",
+  "our_name": "LA: TELEMUNDO 7 (San Diego) HD"
+ },
+ "epg-la-telemundo-miami-hd-4ff8a7ab": {
+  "feed_channel_id": "WSCV-DT.us_locals1",
+  "feed_name": "WSCV-DT",
+  "our_name": "LA: TELEMUNDO MIAMI HD"
+ },
+ "epg-la-tx-telemundo-dallas-91fb8fef": {
+  "feed_channel_id": "KXTX-DT.us_locals1",
+  "feed_name": "KXTX-DT",
+  "our_name": "LA: TX Telemundo Dallas"
+ },
  "epg-la-univision-36-wqhs-cleveland-fc12ba20": {
   "feed_channel_id": "WQHS-DT.us_locals1",
   "feed_name": "WQHS-DT",
   "our_name": "LA: UNIVISION 36 WQHS CLEVELAND"
+ },
+ "epg-la-univision-cleveland-hd-e9e0e14a": {
+  "feed_channel_id": "WQHS-DT.us_locals1",
+  "feed_name": "WQHS-DT",
+  "our_name": "LA: Univision Cleveland HD"
  },
  "epg-la-univisionnow-univision-wgbo-66-chicago-f099c30e": {
   "feed_channel_id": "WGBO-DT.us_locals1",
@@ -138,6 +163,11 @@
   "feed_channel_id": "WCBS-DT.us_locals1",
   "feed_name": "WCBS-DT",
   "our_name": "NY | New York | CBS WCBS"
+ },
+ "epg-ny-new-york-cw-pix-11-b80c3cc0": {
+  "feed_channel_id": "WPIX-DT.us_locals1",
+  "feed_name": "WPIX-DT",
+  "our_name": "NY | New York | CW (PIX 11)"
  },
  "epg-ny-new-york-fox-wnyw-14aa72a3": {
   "feed_channel_id": "WNYW-DT.us_locals1",
@@ -214,10 +244,90 @@
   "feed_name": "WOAI-DT",
   "our_name": "TX | San Antonio | NBC WOAI"
  },
+ "epg-usa-abc-new-york-sd-7f114b4a": {
+  "feed_channel_id": "WABC-DT.us_locals1",
+  "feed_name": "WABC-DT",
+  "our_name": "USA ABC New York SD"
+ },
+ "epg-usa-abc-new-york-uhd-0c63e080": {
+  "feed_channel_id": "WABC-DT.us_locals1",
+  "feed_name": "WABC-DT",
+  "our_name": "USA ABC New York UHD"
+ },
+ "epg-usa-cbs-east-miami-uhd-3365bff3": {
+  "feed_channel_id": "WFOR-DT.us_locals1",
+  "feed_name": "WFOR-DT",
+  "our_name": "USA CBS East Miami UHD"
+ },
+ "epg-usa-cbs-new-york-sd-0fe1d7f3": {
+  "feed_channel_id": "WCBS-DT.us_locals1",
+  "feed_name": "WCBS-DT",
+  "our_name": "USA CBS New York SD"
+ },
+ "epg-usa-cw-18-charlotte-nc-e168e236": {
+  "feed_channel_id": "WCCB-DT.us_locals1",
+  "feed_name": "WCCB-DT",
+  "our_name": "USA CW 18 CHARLOTTE NC"
+ },
+ "epg-usa-cw-east-philadelphia-uhd-9100f373": {
+  "feed_channel_id": "WPSG-DT.us_locals1",
+  "feed_name": "WPSG-DT",
+  "our_name": "USA CW East Philadelphia UHD"
+ },
+ "epg-usa-fox-40-wggb-springfield-415f79e5": {
+  "feed_channel_id": "WGGB-DT2.us_locals1",
+  "feed_name": "WGGB-DT2",
+  "our_name": "USA FOX 40 WGGB SPRINGFIELD"
+ },
+ "epg-usa-fox-53-wgph-pittsburgh-59903894": {
+  "feed_channel_id": "WPGH-DT.us_locals1",
+  "feed_name": "WPGH-DT",
+  "our_name": "USA FOX 53 WGPH PITTSBURGH"
+ },
+ "epg-usa-fox-new-york-sd-df14cc0b": {
+  "feed_channel_id": "WNYW-DT.us_locals1",
+  "feed_name": "WNYW-DT",
+  "our_name": "USA Fox New York SD"
+ },
+ "epg-usa-nbc-10-necn-boston-81c18588": {
+  "feed_channel_id": "WBTS-CD.us_locals1",
+  "feed_name": "WBTS-CD",
+  "our_name": "USA NBC 10 NECN Boston"
+ },
+ "epg-usa-nbc-12-wfsa-montgomery-8b31c6fa": {
+  "feed_channel_id": "WSFA-DT.us_locals1",
+  "feed_name": "WSFA-DT",
+  "our_name": "USA NBC 12 WFSA Montgomery"
+ },
  "epg-usa-nbc-8-kait-jonesboro-d2228519": {
   "feed_channel_id": "KAIT-DT.us_locals1",
   "feed_name": "KAIT-DT",
   "our_name": "USA NBC 8 KAIT JONESBORO"
+ },
+ "epg-usa-nbc-east-uhd-miami-ff1fd1b1": {
+  "feed_channel_id": "WTVJ-DT.us_locals1",
+  "feed_name": "WTVJ-DT",
+  "our_name": "USA NBC East UHD (Miami)"
+ },
+ "epg-usa-nbc-wear-tv2-pensacola-c2b2ef08": {
+  "feed_channel_id": "WEAR-DT2.us_locals1",
+  "feed_name": "WEAR-DT2",
+  "our_name": "USA NBC (WEAR-TV2) Pensacola"
+ },
+ "epg-usa-pbs-13-new-york-9aae3559": {
+  "feed_channel_id": "WNET-DT.us_locals1",
+  "feed_name": "WNET-DT",
+  "our_name": "USA PBS 13 New York"
+ },
+ "epg-usa-pbs-south-florida-west-palm-beach-fort-pierce-acba3ac0": {
+  "feed_channel_id": "WXEL-DT.us_locals1",
+  "feed_name": "WXEL-DT",
+  "our_name": "USA PBS South Florida West Palm Beach/Fort Pierce"
+ },
+ "epg-usa-telemundo-20-san-diego-ac2905f8": {
+  "feed_channel_id": "KUAN-LD.us_locals1",
+  "feed_name": "KUAN-LD",
+  "our_name": "USA TELEMUNDO 20 SAN DIEGO"
  },
  "epg-va-charlottesville-nbc-wvir-a6ad9b96": {
   "feed_channel_id": "WVIR-CD.us_locals1",
@@ -369,6 +479,31 @@
   "feed_name": "KXTX-DT",
   "our_name": "LA: Telemundo 36 KXTX Dallas"
  },
+ "m3u-la-telemundo-40-tucson-hd": {
+  "feed_channel_id": "KHRR-DT.us_locals1",
+  "feed_name": "KHRR-DT",
+  "our_name": "LA: TELEMUNDO 40 (Tucson) HD"
+ },
+ "m3u-la-telemundo-47-linden": {
+  "feed_channel_id": "WNJU-DT.us_locals1",
+  "feed_name": "WNJU-DT",
+  "our_name": "LA: TELEMUNDO 47 (LINDEN)"
+ },
+ "m3u-la-telemundo-7-san-diego-hd": {
+  "feed_channel_id": "KUAN-LD.us_locals1",
+  "feed_name": "KUAN-LD",
+  "our_name": "LA: TELEMUNDO 7 (San Diego) HD"
+ },
+ "m3u-la-telemundo-boston-hd": {
+  "feed_channel_id": "WNEU-DT.us_locals1",
+  "feed_name": "WNEU-DT",
+  "our_name": "LA: Telemundo Boston HD"
+ },
+ "m3u-la-telemundo-fresno": {
+  "feed_channel_id": "KNSO-DT.us_locals1",
+  "feed_name": "KNSO-DT",
+  "our_name": "LA: Telemundo Fresno"
+ },
  "m3u-la-telemundo-harlingen-ktlm": {
   "feed_channel_id": "KTLM-DT.us_locals1",
   "feed_name": "KTLM-DT",
@@ -384,25 +519,115 @@
   "feed_name": "KTMD-DT",
   "our_name": "LA: TELEMUNDO KTMD HOUSTON"
  },
+ "m3u-la-telemundo-las-vegas": {
+  "feed_channel_id": "KBLR-DT.us_locals1",
+  "feed_name": "KBLR-DT",
+  "our_name": "LA: TELEMUNDO LAS VEGAS"
+ },
+ "m3u-la-telemundo-los-angeles": {
+  "feed_channel_id": "KVEA-DT.us_locals1",
+  "feed_name": "KVEA-DT",
+  "our_name": "LA: Telemundo Los Angeles"
+ },
+ "m3u-la-telemundo-miami-hd": {
+  "feed_channel_id": "WSCV-DT.us_locals1",
+  "feed_name": "WSCV-DT",
+  "our_name": "LA: TELEMUNDO MIAMI HD"
+ },
  "m3u-la-telemundo-new-york-wnju": {
   "feed_channel_id": "WNJU-DT.us_locals1",
   "feed_name": "WNJU-DT",
   "our_name": "LA: TELEMUNDO NEW YORK (WNJU)"
+ },
+ "m3u-la-telemundo-san-antonio": {
+  "feed_channel_id": "KVDA-DT.us_locals1",
+  "feed_name": "KVDA-DT",
+  "our_name": "LA: TELEMUNDO SAN ANTONIO"
  },
  "m3u-la-telemundo-wktb-atlanta": {
   "feed_channel_id": "WKTB-CD.us_locals1",
   "feed_name": "WKTB-CD",
   "our_name": "LA: Telemundo (WKTB) Atlanta"
  },
+ "m3u-la-tx-telemundo-dallas": {
+  "feed_channel_id": "KXTX-DT.us_locals1",
+  "feed_name": "KXTX-DT",
+  "our_name": "LA: TX Telemundo Dallas"
+ },
+ "m3u-la-univision-23-dallas-hd": {
+  "feed_channel_id": "KUVN-DT.us_locals1",
+  "feed_name": "KUVN-DT",
+  "our_name": "LA: Univision 23 Dallas HD"
+ },
  "m3u-la-univision-36-wqhs-cleveland": {
   "feed_channel_id": "WQHS-DT.us_locals1",
   "feed_name": "WQHS-DT",
   "our_name": "LA: UNIVISION 36 WQHS CLEVELAND"
  },
+ "m3u-la-univision-atlanta-hd": {
+  "feed_channel_id": "WUVG-DT.us_locals1",
+  "feed_name": "WUVG-DT",
+  "our_name": "LA: Univision Atlanta HD"
+ },
+ "m3u-la-univision-austin-hd": {
+  "feed_channel_id": "KAKW-DT.us_locals1",
+  "feed_name": "KAKW-DT",
+  "our_name": "LA: Univision Austin HD"
+ },
+ "m3u-la-univision-chicago-hd": {
+  "feed_channel_id": "WGBO-DT.us_locals1",
+  "feed_name": "WGBO-DT",
+  "our_name": "LA: Univision Chicago HD"
+ },
+ "m3u-la-univision-cleveland-hd": {
+  "feed_channel_id": "WQHS-DT.us_locals1",
+  "feed_name": "WQHS-DT",
+  "our_name": "LA: Univision Cleveland HD"
+ },
  "m3u-la-univision-el-paso-kint": {
   "feed_channel_id": "KINT-DT.us_locals1",
   "feed_name": "KINT-DT",
   "our_name": "LA: Univision El Paso KINT"
+ },
+ "m3u-la-univision-houston-hd": {
+  "feed_channel_id": "KXLN-DT.us_locals1",
+  "feed_name": "KXLN-DT",
+  "our_name": "LA: Univision Houston HD"
+ },
+ "m3u-la-univision-los-angeles-hd": {
+  "feed_channel_id": "KMEX-DT.us_locals1",
+  "feed_name": "KMEX-DT",
+  "our_name": "LA: Univision Los Angeles HD"
+ },
+ "m3u-la-univision-miami-hd": {
+  "feed_channel_id": "WLTV-DT.us_locals1",
+  "feed_name": "WLTV-DT",
+  "our_name": "LA: Univision Miami HD"
+ },
+ "m3u-la-univision-new-york-ny": {
+  "feed_channel_id": "WXTV-DT.us_locals1",
+  "feed_name": "WXTV-DT",
+  "our_name": "LA: Univision New York NY"
+ },
+ "m3u-la-univision-philadelphia-hd": {
+  "feed_channel_id": "WUVP-DT.us_locals1",
+  "feed_name": "WUVP-DT",
+  "our_name": "LA: Univision Philadelphia HD"
+ },
+ "m3u-la-univision-phoenix-hd": {
+  "feed_channel_id": "KTVW-DT.us_locals1",
+  "feed_name": "KTVW-DT",
+  "our_name": "LA: Univision Phoenix HD"
+ },
+ "m3u-la-univision-san-antonio-hd": {
+  "feed_channel_id": "KWEX-DT.us_locals1",
+  "feed_name": "KWEX-DT",
+  "our_name": "LA: Univision San Antonio HD"
+ },
+ "m3u-la-univisionnow-univision-sanfrancisco": {
+  "feed_channel_id": "KDTV-DT.us_locals1",
+  "feed_name": "KDTV-DT",
+  "our_name": "LA: UnivisionNow Univision SanFrancisco"
  },
  "m3u-la-univisionnow-univision-wgbo-66chicago": {
   "feed_channel_id": "WGBO-DT.us_locals1",
@@ -418,6 +643,11 @@
   "feed_channel_id": "KYTV-DT.us_locals1",
   "feed_name": "KYTV-DT",
   "our_name": "NBC KYTV Springfield"
+ },
+ "m3u-ny-new-york-cw-pix-11": {
+  "feed_channel_id": "WPIX-DT.us_locals1",
+  "feed_name": "WPIX-DT",
+  "our_name": "NY | New York | CW (PIX 11)"
  },
  "m3u-sd-sioux-falls-fox-kttw": {
   "feed_channel_id": "KTTW-DT.us_locals1",
@@ -454,6 +684,11 @@
   "feed_name": "WTRF-DT",
   "our_name": "US CBS 7 (WTRF) Wheeling"
  },
+ "m3u-us-cw-13-wham-rochester-h": {
+  "feed_channel_id": "WHAM-DT2.us_locals1",
+  "feed_name": "WHAM-DT2",
+  "our_name": "US CW 13 (WHAM) Rochester (H)"
+ },
  "m3u-us-cw-25-wcww-south-bendelkhart-area": {
   "feed_channel_id": "WCWW-LD.us_locals1",
   "feed_name": "WCWW-LD",
@@ -464,10 +699,165 @@
   "feed_name": "KRON-DT",
   "our_name": "US CW 4 (KRON) San Francisco"
  },
+ "m3u-usa-abc-connecticut": {
+  "feed_channel_id": "WTNH-DT.us_locals1",
+  "feed_name": "WTNH-DT",
+  "our_name": "USA ABC Connecticut"
+ },
+ "m3u-usa-abc-east-miami": {
+  "feed_channel_id": "WPLG-DT.us_locals1",
+  "feed_name": "WPLG-DT",
+  "our_name": "USA ABC East (Miami)"
+ },
+ "m3u-usa-abc-houston-wtrk": {
+  "feed_channel_id": "KTRK-DT.us_locals1",
+  "feed_name": "KTRK-DT",
+  "our_name": "USA ABC Houston WTRK"
+ },
+ "m3u-usa-abc-tampa-bay": {
+  "feed_channel_id": "WFTS-DT.us_locals1",
+  "feed_name": "WFTS-DT",
+  "our_name": "USA ABC Tampa Bay"
+ },
  "m3u-usa-cbs-7-jackson-tennessee-wbbj": {
   "feed_channel_id": "WBBJ-DT.us_locals1",
   "feed_name": "WBBJ-DT",
   "our_name": "USA CBS 7 Jackson Tennessee WBBJ"
+ },
+ "m3u-usa-cw-east-philly": {
+  "feed_channel_id": "WPSG-DT.us_locals1",
+  "feed_name": "WPSG-DT",
+  "our_name": "USA CW EAST (PHILLY)"
+ },
+ "m3u-usa-fox-network-miami-uhd": {
+  "feed_channel_id": "WSVN-DT.us_locals1",
+  "feed_name": "WSVN-DT",
+  "our_name": "USA Fox Network Miami UHD"
+ },
+ "m3u-usa-fox-wheeling-wtov": {
+  "feed_channel_id": "WTOV-DT2.us_locals1",
+  "feed_name": "WTOV-DT2",
+  "our_name": "USA FOX Wheeling WTOV"
+ },
+ "m3u-usa-nbc-east-new-york-sd": {
+  "feed_channel_id": "WNBC-DT.us_locals1",
+  "feed_name": "WNBC-DT",
+  "our_name": "USA NBC East New York SD"
+ },
+ "m3u-usa-pbs-13-new-york": {
+  "feed_channel_id": "WNET-DT.us_locals1",
+  "feed_name": "WNET-DT",
+  "our_name": "USA PBS 13 NEW YORK"
+ },
+ "m3u-usa-pbs-8-tv8-houston": {
+  "feed_channel_id": "KUHT-DT.us_locals1",
+  "feed_name": "KUHT-DT",
+  "our_name": "USA PBS 8 (TV8) HOUSTON"
+ },
+ "m3u-usa-pbs-9-nine-network-st-louis": {
+  "feed_channel_id": "KETC-DT.us_locals1",
+  "feed_name": "KETC-DT",
+  "our_name": "USA PBS 9 NINE NETWORK ST. LOUIS"
+ },
+ "m3u-usa-pbs-albuquerquesanta-fe": {
+  "feed_channel_id": "KNME-DT.us_locals1",
+  "feed_name": "KNME-DT",
+  "our_name": "USA PBS Albuquerque-Santa Fe"
+ },
+ "m3u-usa-pbs-detroit": {
+  "feed_channel_id": "WTVS-DT.us_locals1",
+  "feed_name": "WTVS-DT",
+  "our_name": "USA PBS DETROIT"
+ },
+ "m3u-usa-pbs-el-paso-tx": {
+  "feed_channel_id": "KCOS-DT.us_locals1",
+  "feed_name": "KCOS-DT",
+  "our_name": "USA PBS EL PASO TX"
+ },
+ "m3u-usa-pbs-etpbs-tricities": {
+  "feed_channel_id": "WETP-DT.us_locals1",
+  "feed_name": "WETP-DT",
+  "our_name": "USA PBS (ETPBS) Tri-Cities"
+ },
+ "m3u-usa-pbs-fresnovisalia": {
+  "feed_channel_id": "KVPT-DT.us_locals1",
+  "feed_name": "KVPT-DT",
+  "our_name": "USA PBS Fresno/Visalia"
+ },
+ "m3u-usa-pbs-georgia-public-broadcasting-marietta": {
+  "feed_channel_id": "WGTV-DT.us_locals1",
+  "feed_name": "WGTV-DT",
+  "our_name": "USA PBS Georgia Public Broadcasting Marietta"
+ },
+ "m3u-usa-pbs-iowa-sioux-city": {
+  "feed_channel_id": "KSIN-DT.us_locals1",
+  "feed_name": "KSIN-DT",
+  "our_name": "USA PBS (IOWA) Sioux City"
+ },
+ "m3u-usa-pbs-kansas-city": {
+  "feed_channel_id": "KCPT-DT.us_locals1",
+  "feed_name": "KCPT-DT",
+  "our_name": "USA PBS KANSAS CITY"
+ },
+ "m3u-usa-pbs-ket-tv": {
+  "feed_channel_id": "WKLE-DT.us_locals1",
+  "feed_name": "WKLE-DT",
+  "our_name": "USA PBS KET TV"
+ },
+ "m3u-usa-pbs-lowa-davenportrock-islandmoline": {
+  "feed_channel_id": "WQPT-DT.us_locals1",
+  "feed_name": "WQPT-DT",
+  "our_name": "USA PBS Lowa Davenport/Rock Island/Moline"
+ },
+ "m3u-usa-pbs-maine-bangor": {
+  "feed_channel_id": "WMEB-DT.us_locals1",
+  "feed_name": "WMEB-DT",
+  "our_name": "USA PBS (MAINE) Bangor"
+ },
+ "m3u-usa-pbs-mobilepensacolafort-walton-beach": {
+  "feed_channel_id": "WSRE-DT.us_locals1",
+  "feed_name": "WSRE-DT",
+  "our_name": "USA PBS Mobile/Pensacola/Fort Walton Beach"
+ },
+ "m3u-usa-pbs-nhpbs-boston": {
+  "feed_channel_id": "WENH-DT.us_locals1",
+  "feed_name": "WENH-DT",
+  "our_name": "USA PBS (NHPBS) BOSTON"
+ },
+ "m3u-usa-pbs-nine-st-louis": {
+  "feed_channel_id": "KETC-DT.us_locals1",
+  "feed_name": "KETC-DT",
+  "our_name": "USA PBS NINE St. Louis"
+ },
+ "m3u-usa-pbs-oeta-oklahoma-city": {
+  "feed_channel_id": "KETA-DT.us_locals1",
+  "feed_name": "KETA-DT",
+  "our_name": "USA PBS (OETA) Oklahoma City"
+ },
+ "m3u-usa-pbs-rmpbs-denver": {
+  "feed_channel_id": "KRMA-DT.us_locals1",
+  "feed_name": "KRMA-DT",
+  "our_name": "USA PBS (RMPBS) DENVER"
+ },
+ "m3u-usa-pbs-scetv-charlotte": {
+  "feed_channel_id": "WNSC-DT.us_locals1",
+  "feed_name": "WNSC-DT",
+  "our_name": "USA PBS (SCETV) CHARLOTTE"
+ },
+ "m3u-usa-pbs-unctv-norfolkportsmouthnewport-news": {
+  "feed_channel_id": "WUND-DT.us_locals1",
+  "feed_name": "WUND-DT",
+  "our_name": "USA PBS (UNC-TV) Norfolk/Portsmouth/Newport News"
+ },
+ "m3u-usa-telemundo-47-new-york": {
+  "feed_channel_id": "WNJU-DT.us_locals1",
+  "feed_name": "WNJU-DT",
+  "our_name": "USA TELEMUNDO 47 NEW YORK"
+ },
+ "m3u-usa-zanesville-oh-whizd2-fox-19": {
+  "feed_channel_id": "WHIZ-DT2.us_locals1",
+  "feed_name": "WHIZ-DT2",
+  "our_name": "USA Zanesville, OH WHIZ-D2 FOX 19"
  },
  "m3u-uss-pbs-21-wvia-scranton": {
   "feed_channel_id": "WVIA-DT.us_locals1",
@@ -483,6 +873,11 @@
   "feed_channel_id": "WISC-DT.us_locals1",
   "feed_name": "WISC-DT",
   "our_name": "WI | Madison | CBS WISC"
+ },
+ "nbc15wpmi.us": {
+  "feed_channel_id": "WEAR-DT2.us_locals1",
+  "feed_name": "WEAR-DT2",
+  "our_name": "USA NBC (WEAR-TV2) Pensacola"
  },
  "stream-517790": {
   "feed_channel_id": "KTUU-DT.us_locals1",
@@ -503,6 +898,11 @@
   "feed_channel_id": "CIMT-DT.us_locals1",
   "feed_name": "CIMT-DT",
   "our_name": "CA TVA Riviere-du-Loup (CIMT)"
+ },
+ "wbra.us": {
+  "feed_channel_id": "WBRA-DT.us_locals1",
+  "feed_name": "WBRA-DT",
+  "our_name": "USA PBS 15 (WBRA) Blue Ridge"
  },
  "wmyd.us": {
   "feed_channel_id": "WMYD-DT.us_locals1",

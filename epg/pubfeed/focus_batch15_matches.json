@@ -1,0 +1,47 @@
+[
+ {
+  "target_id": "epg-la-univision-tlnovelas-87f0b00d",
+  "feed_country": "US",
+  "feed_channel_id": "465283"
+ },
+ {
+  "target_id": "m3u-la-univision-tlnovelas",
+  "feed_country": "US",
+  "feed_channel_id": "465283"
+ },
+ {
+  "target_id": "epg-la-univision-telenovelas-hd-cfd23e01",
+  "feed_country": "US",
+  "feed_channel_id": "465283"
+ },
+ {
+  "target_id": "m3u-la-univision-telenovelas-hd",
+  "feed_country": "US",
+  "feed_channel_id": "465283"
+ },
+ {
+  "target_id": "m3u-latin-sur-peru",
+  "feed_country": "US",
+  "feed_channel_id": "465011"
+ },
+ {
+  "target_id": "epg-pe-peru-magico-8ab6d864",
+  "feed_country": "US",
+  "feed_channel_id": "465257"
+ },
+ {
+  "target_id": "m3u-usa-latin-centroamerica-tv",
+  "feed_country": "US",
+  "feed_channel_id": "464760"
+ },
+ {
+  "target_id": "epg-usa-latin-gol-tv-50295813",
+  "feed_country": "US",
+  "feed_channel_id": "464780"
+ },
+ {
+  "target_id": "epg-usa-latin-mexicanal-375e21a6",
+  "feed_country": "US",
+  "feed_channel_id": "464826"
+ }
+]

@@ -167,6 +167,20 @@ def main():
         print("PROVIDER_EPG_OK=false")
         return 0
     log(f"stream list complete: {len(streams)} streams")
+    # ESPN+ filler (2026-12-17): stream names carry today's event slate;
+    # emit pubfeed/espnplus_events.json for builder stage 3j (no 2nd fetch).
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from update_espnplus_schedule import parse_stream_names
+        _events, _stats = parse_stream_names(streams.values(), slot_map={})
+        _out = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                            "pubfeed", "espnplus_events.json")
+        if _events:
+            with open(_out, "w") as _f:
+                json.dump(_events, _f)
+        log(f"espnplus events staged: {_stats}")
+    except Exception as e:
+        log(f"espnplus staging skipped: {type(e).__name__}")
 
     # --- phase 2: per-stream EPG ---
     sids = sorted(streams.keys())

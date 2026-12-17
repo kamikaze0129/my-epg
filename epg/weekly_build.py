@@ -307,6 +307,94 @@ CLONE_SOURCES = {
     'stream-648086': 'nbckhnl.us',
     'stream-517437': 'abckitv.us',
     'stream-648359': 'abckitv.us',
+    # filler clones 2026-12-17 (Chris): 86 twin/alias targets validated
+    # against Dec 17 guide; sources carry real future programmes.
+    'NTN24': 'epg-mx-ntn24-fhd-b22eac2a',  # USA Latin Nuestra Tele Noticias 24 <= MX: NTN24 FHD
+    'NTN24-M': 'epg-mx-ntn24-fhd-b22eac2a',  # USA Latin NTN24 <= MX: NTN24 FHD
+    'epg-usa-abc-new-york-sd-7f114b4a': 'abcwabc.us',  # USA ABC New York SD <= USA ABC 7 (WABC) New York
+    'epg-usa-abc-new-york-uhd-0c63e080': 'abcwabc.us',  # USA ABC New York UHD <= USA ABC 7 (WABC) New York
+    'epg-usa-ahc-8598d6d4': 'americanheroeschannel.us',  # USA AHC <= USA American Heroes*
+    'epg-usa-bally-sports-yes-hd-fc638f06': 'yesnetwork.us',  # USA Bally SPORTS YES HD <= USA Bally SPORTS YES HD
+    'epg-usa-bein-sports-6-hd-088c7c7d': 'beinsports6.us',  # USA BeIN SPORTS 6 HD <= USA BeIN Sports 6
+    'epg-usa-bein-sports-7-5d4208ca': 'beinsports7.us',  # USA BeIN Sports 7 <= USA BeIN Sports 7
+    'epg-usa-bein-sports-7-hd-72dec95d': 'beinsports7.us',  # USA BeIN SPORTS 7 HD <= USA BeIN Sports 7
+    'epg-usa-bein-sports-lhd-c3c8fb7c': 'beinsports.us',  # USA beIN Sports LHD <= USA beIN Sports LHD
+    'epg-usa-cbn-news-international-67339069': 'cbnnews.us',  # USA CBN News International <= USA CBN News International
+    'epg-usa-cbs-east-miami-uhd-3365bff3': 'cbs4wfor.us',  # USA CBS East Miami UHD <= USA CBS Miami WFOR
+    'epg-usa-cbs-new-york-sd-0fe1d7f3': 'cbs2wcbs.us',  # USA CBS New York SD <= USA CBS New York SD
+    'epg-usa-cbs-pop-41d94523': 'poptv.us',  # USA CBS POP <= USA CBS POP
+    'epg-usa-cozi-tv-lhd-b43c7684': 'cozinetwork.us',  # USA COZI TV LHD <= USA Cozi TV
+    'epg-usa-cw-18-charlotte-nc-e168e236': 'cw18wccb.us',  # USA CW 18 CHARLOTTE NC <= USA CW 18 WCCB Charlotte
+    'epg-usa-cw-east-philadelphia-uhd-9100f373': 'epg-usa-cw-phl17-wphl-tv-philadelphia-d3f9ad12',  # USA CW East Philadelphia UHD <= USA CW PHL17 (WPHL-TV) Philadelphia
+    'epg-usa-epix-1619a76c': 'mgm.us',  # USA EPIX <= USA EPIX
+    'epg-usa-epix-hits-uhd-e157c1c7': 'epixhits.us',  # USA Epix Hits UHD <= USA EPIX Hits LHD
+    'epg-usa-epix2-9e69b5ed': 'mgmmarquee.us',  # USA EPIX2 <= USA MGM+ Marquee
+    'epg-usa-fanduel-sports-southwest-hd-3775874e': 'ballysportssouthwest.us',  # USA FanDuel Sports SOUTHWEST HD <= USA FOX Sports Southwest
+    'epg-usa-film-detective-st-2b2e8508': 'tfd.us',  # USA Film Detective (ST) <= USA The Film Detective
+    'epg-usa-fox-53-wgph-pittsburgh-59903894': 'foxwpgh.us',  # USA FOX 53 WGPH PITTSBURGH <= USA Fox Pittsburgh WPGH
+    'epg-usa-fox-business-channel-fe7e9359': 'foxbusiness.us',  # USA Fox Business channel <= USA Fox Business channel
+    'epg-usa-fox-new-york-sd-df14cc0b': 'foxwnyw.us',  # USA Fox New York SD <= USA Fox New York SD
+    'epg-usa-fox-sports-southwest-b0ea18a1': 'ballysportssouthwest.us',  # USA FOX Sports Southwest <= USA FOX Sports Southwest
+    'epg-usa-foxnet-harrisonburg-va-1cb9a6b4': 'fox43wsvf.us',  # USA FOXNET HARRISONBURG VA <= USA FOXNET HARRISONBURG VA
+    'epg-usa-foxnet-san-angelo-tx-9e52f9b3': 'fox10kidy.us',  # USA FOXNET SAN ANGELO TX <= USA FOXNET SAN ANGELO TX
+    'epg-usa-gbn-6f36790e': 'gbnews.uk',  # USA GBN <= USA GBN
+    'epg-usa-great-american-christmas-family-b4aed97c': 'gacfamily.us',  # USA Great American Christmas Family <= USA Great American Family (Country)
+    'epg-usa-id-east-uhd-e59f7f94': 'investigationdiscovery.us',  # USA ID East UHD* <= USA ID East UHD*
+    'epg-usa-latin-gol-tv-50295813': 'goltv.us',  # USA Latin GOL TV* <= USA Latin GOL TV*
+    'epg-usa-latin-mexicanal-375e21a6': 'mexicanal.us',  # USA Latin Mexicanal <= USA Music Choice Video | Mexicana
+    'epg-usa-latin-nbc-universo-350f0d75': 'nbcuniverso.us',  # USA Latin NBC Universo <= USA NBC UNIVERSO
+    'epg-usa-mavtv-motorsports-network-fhd-5df3f6d5': 'mavtv.us',  # USA MavTV Motorsports Network FHD <= USA MavTV Motorsports Network FHD
+    'epg-usa-my-38-boston-d1e24882': 'epg-usa-my-38-wsbk-boston-16053f66',  # USA MY 38 - BOSTON <= USA MY 38 WSBK BOSTON
+    'epg-usa-my-50-chicago-45e90258': 'my50wpwr.us',  # USA MY 50 - CHICAGO <= USA MY 50 WPWR CHICAGO
+    'epg-usa-my-9-new-york-19fff55c': 'my9wwor.us',  # USA My 9 New York <= USA My 9 New York
+    'epg-usa-nbc-10-necn-boston-81c18588': 'nbc10wbts.us',  # USA NBC 10 NECN Boston <= USA NBC 10 NECN Boston
+    'epg-usa-nbc-12-wfsa-montgomery-8b31c6fa': 'nbc12wsfa.us',  # USA NBC 12 WFSA Montgomery <= USA NBC 12 WSFA MONTGOMERY
+    'epg-usa-nbc-east-uhd-miami-ff1fd1b1': 'nbc6wtvj.us',  # USA NBC East UHD (Miami) <= USA NBC 6 WTVJ MIAMI
+    'epg-usa-nbc-sports-boston-lhd-d52928d0': 'nbcsportsboston.us',  # USA NBC Sports Boston LHD <= USA NBC Sports Boston LHD
+    'epg-usa-nbc-sports-philadelphia-back-up-42634cb2': 'epg-usa-nbc-sports-philadelphia-1efe5843',  # USA NBC Sports Philadelphia (Back Up) <= USA NBC Sports Philadelphia
+    'epg-usa-nbc-sports-philly-hd-01250736': 'nbcsportsphiladelphia.us',  # USA NBC SPORTS PHILLY HD <= USA NBC SPORTS PHILLY HD
+    'epg-usa-nbc-sports-washington-lhd-8fb2be29': 'monumentalsportsnetwork.us',  # USA NBC Sports Washington LHD <= USA Monumental Sports Network (NBC Sports Washington)
+    'epg-usa-nbc-sports-washington-plus-18bd100d': 'nbcsportnwashington.us',  # USA NBC Sports Washington Plus <= USA NBC Sports Washington Plus
+    'epg-usa-nbcsn-bay-area-hd-7bd311ea': 'nbcsportsbayarea.us',  # USA NBCSN Bay Area HD <= USA NBC SPORTS BAY AREA HD
+    'epg-usa-nbcsn-boston-hd-0877e162': 'nbcsportsboston.us',  # USA NBCSN BOSTON | HD <= USA NBC Sports Boston LHD
+    'epg-usa-nbcsn-philadelphia-hd-98ffb56c': 'epg-usa-nbc-sports-philadelphia-1efe5843',  # USA NBCSN PHILADELPHIA HD <= USA NBC Sports Philadelphia
+    'epg-usa-nbcsn-washington-hd-8025335c': 'monumentalsportsnetwork.us',  # USA NBCSN WASHINGTON | HD <= USA Monumental Sports Network (NBC Sports Washington)
+    'epg-usa-nfl-red-zone-lhd-136c3a36': 'nflredzone.us',  # USA NFL Red Zone LHD <= USA NFL Red Zone LHD
+    'epg-usa-paramount-tv-538b8f26': 'paramountnetwork.us',  # USA Paramount TV <= USA Paramount TV
+    'epg-usa-pbs-13-new-york-9aae3559': 'pbs13wnet.us',  # USA PBS 13 New York <= USA PBS 13 NEW YORK
+    'epg-usa-pbs-south-florida-west-palm-beach-fort-pierce-acba3ac0': 'pbswgcu.us',  # USA PBS South Florida West Palm Beach/Fort Pierce <= USA PBS South Florida West Palm Beach/Fort Pierce
+    'epg-usa-pop-tv-hd-90caf03c': 'poptv.us',  # USA POP TV HD <= USA CBS POP
+    'epg-usa-sony-movie-channel-lhd-591ca288': 'sony.us',  # USA Sony Movie Channel LHD <= USA Sony Movie Channel
+    'epg-usa-sportsnet-new-york-hd-7814babd': 'sportsnetnewyork.us',  # USA SPORTSNET New York HD <= USA SPORTSNET New York HD
+    'epg-usa-telemundo-20-san-diego-ac2905f8': 'telemundokuan.us',  # USA TELEMUNDO 20 SAN DIEGO <= USA TELEMUNDO 20 SAN DIEGO
+    'epg-usa-the-movie-channel-xtra-8de63813': '360north.us',  # USA The Movie Channel Xtra <= USA The Movie Channel Xtra
+    'epg-usa-travel-6e54dccb': 'epg-usa-travel-channel-east-lhd-0593ceeb',  # USA Travel <= USA Travel Channel East LHD*
+    'epg-usa-travel-channel-c84ec85a': 'epg-usa-travel-channel-east-lhd-0593ceeb',  # USA TRAVEL CHANNEL <= USA Travel Channel East LHD*
+    'm3u-usa-abc-connecticut': 'm3u-usa-abc-8-wtnh-new-haven',  # USA ABC Connecticut <= USA ABC 8 WTNH NEW HAVEN
+    'm3u-usa-abc-houston-wtrk': 'abc13ktrktv.us',  # USA ABC Houston WTRK <= USA ABC 13 KTRK HOUSTON
+    'm3u-usa-abc-tampa-bay': 'abc28wfts.us',  # USA ABC Tampa Bay <= USA ABC 28 WFTS TAMPA
+    'm3u-usa-cbs-east-sd': 'cbs2wcbs.us',  # USA CBS East SD <= USA CBS New York SD
+    'm3u-usa-cornerstone-television': 'cornerstonetelevision.us',  # USA Cornerstone Television <= USA Cornerstone
+    'm3u-usa-cw-east-philly': 'epg-usa-cw-phl17-wphl-tv-philadelphia-d3f9ad12',  # USA CW EAST (PHILLY) <= USA CW PHL17 (WPHL-TV) Philadelphia
+    'm3u-usa-cw-east-sd': 'epg-usa-wpix-11-ny-hd-4fd7d121',  # USA CW East SD <= USA WPIX 11 NY HD
+    'm3u-usa-first-alert-4-st-louis': 'cbs4kmov.us',  # USA First Alert 4 St. Louis <= USA CBS St Louis KMOV
+    'm3u-usa-fox-network-east-sd': 'foxwnyw.us',  # USA Fox Network East SD <= USA Fox New York SD
+    'm3u-usa-fox-network-miami-uhd': 'fox7wsvn.us',  # USA Fox Network Miami UHD <= USA FOX Miami WSVN UHD
+    'm3u-usa-gac-family': 'gacfamily.us',  # USA GAC Family <= USA Great American Family (Country)
+    'm3u-usa-nbc-east-new-york-sd': 'nbcwnbc.us',  # USA NBC East New York SD <= NY | New York | NBC WNBC
+    'm3u-usa-pbs-13-new-york': 'pbs13wnet.us',  # USA PBS 13 NEW YORK <= USA PBS 13 NEW YORK
+    'm3u-usa-pbs-detroit': 'pbswtvs.us',  # USA PBS DETROIT <= USA PBS Detroit (WTVS)
+    'm3u-usa-pbs-kansas-city': 'pbskcpt.us',  # USA PBS KANSAS CITY <= USA PBS 11 KTWU KANSAS CITY
+    'm3u-usa-pbs-kids-atlanta': 'pbskids.us',  # USA PBS Kids Atlanta <= USA PBS Kids
+    'm3u-usa-pbs-kids-baltimore': 'pbskids.us',  # USA PBS Kids Baltimore <= USA PBS Kids
+    'm3u-usa-pbs-kids-hartfordnew-haven': 'pbskids.us',  # USA PBS Kids Hartford/New Haven <= USA PBS Kids
+    'm3u-usa-pbs-kids-indianapolis': 'pbskids.us',  # USA PBS Kids Indianapolis <= USA PBS Kids
+    'm3u-usa-pbs-kids-norfolkportsmouthnewport-news': 'pbskids.us',  # USA PBS Kids Norfolk/Portsmouth/Newport News <= USA PBS Kids
+    'm3u-usa-pbs-kids-philadelphia': 'pbskids.us',  # USA PBS Kids PHILADELPHIA <= USA PBS Kids
+    'm3u-usa-pbs-kids-presque-isle': 'pbskids.us',  # USA PBS Kids Presque Isle <= USA PBS Kids
+    'm3u-usa-pbs-rmpbs-denver': 'pbskbdi.us',  # USA PBS (RMPBS) DENVER <= USA PBS KRMA CO Denver
+    'm3u-usa-telemundo-47-new-york': 'telemundownju.us',  # USA TELEMUNDO 47 NEW YORK <= LA: TELEMUNDO NEW YORK (WNJU)
+    'm3u-usa-the-grio-tv': 'grio.us',  # USA The Grio TV <= USA The Grio
 }
 
 # Fossilized per-event display names: numbered event channels (BIG10+, ESPN+,
@@ -439,7 +527,7 @@ def rolling_placeholder(cid, start, title=None):
 # Batch order for the verified pubfeed set (later batches override earlier).
 FOCUS_BATCH_FILES = (
     ['focus_uk_ca_us_matches.json'] +
-    [f'focus_batch{n}_matches.json' for n in (4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)]
+    [f'focus_batch{n}_matches.json' for n in (4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15)]
 )
 
 
@@ -721,39 +809,59 @@ def fetch_tvguide(matches, workdir):
 
 def inject_event_labels(roster, verified_fresh):
     """Stage 3j: turn staged event labels (PPV/ESPN+/FloSports/Fanatiz)
-    into programme blocks. Only future events with a real EPG channel id,
-    and never overwrites channels that already have real listings."""
+    into programme blocks. Never overwrites channels with real listings."""
     now = datetime.now(timezone.utc)
+    by_espn_number = {}
+    for cid, (name, _icon) in roster.items():
+        m = re.match(r"^USA ESPN\+\s*0*(\d+)$", (name or "").strip())
+        if m:
+            by_espn_number[int(m.group(1))] = cid
     injected = {}
     for label, path in EVENT_FILES.items():
         if not os.path.isfile(path):
+            log(f"events: {label}: file missing ({path})")
             continue
         try:
             events = json.load(open(path))
-        except Exception:
+        except Exception as e:
+            log(f"events: {label}: unreadable ({type(e).__name__})")
             continue
-        if isinstance(events, dict):  # ppv file is a list; be tolerant
+        if isinstance(events, dict):
             events = events.get('events', [])
-        n = 0
+        n = miss_id = miss_time = miss_fresh = 0
+        per_slot = {}
         for ev in events:
             tid = ev.get('epg_channel_id')
-            if not tid or tid not in roster or tid in verified_fresh:
+            if (not tid or tid not in roster) and ev.get('espn_number'):
+                tid = by_espn_number.get(int(ev['espn_number']))
+            if not tid or tid not in roster:
+                miss_id += 1
                 continue
-            if ev.get('status') != 'future':
+            if tid in verified_fresh:
+                miss_fresh += 1
                 continue
             title = (ev.get('event_title') or '').strip()
             start = parse_ts(ev.get('start_utc') or '')
-            if not (title and start and start > now):
-                continue
             dur = int(ev.get('duration_min_estimated') or 180)
-            stop = start + timedelta(minutes=dur)
-            prog = serialize_fresh_prog(fmt_ts(start), fmt_ts(stop), tid,
-                                        title, '')
-            injected.setdefault(tid, []).append(prog)
-            n += 1
-        if n:
-            log(f"events: {label}: {n} future event blocks for "
-                f"{len([t for t in injected])} channels")
+            if not (title and start and start + timedelta(minutes=dur) > now):
+                miss_time += 1
+                continue
+            per_slot.setdefault(tid, []).append((start, dur, title))
+        for tid, evs in per_slot.items():
+            evs.sort()
+            for i, (start, dur, title) in enumerate(evs):
+                stop = start + timedelta(minutes=dur)
+                if i + 1 < len(evs) and evs[i + 1][0] > start:
+                    stop = min(stop, evs[i + 1][0])
+                if stop <= start:
+                    continue
+                injected.setdefault(tid, []).append(
+                    serialize_fresh_prog(fmt_ts(start), fmt_ts(stop), tid,
+                                        title, ''))
+                n += 1
+        log(f"events: {label}: {n} event blocks, "
+            f"misses id={miss_id} time={miss_time} already-fresh={miss_fresh} "
+            f"of {len(events)} staged")
     for tid, plist in injected.items():
         if tid not in verified_fresh:
             verified_fresh[tid] = sorted(plist)
@@ -1188,6 +1296,10 @@ def build_output(prev_path, out_path, roster, order, classes, min_start_247,
     # already in local air time; clones are NEVER re-shifted.
     clone_targets = {}
     for _tid, _sid in CLONE_SOURCES.items():
+        if _tid in verified_new or _tid in service_new:
+            continue  # target got its own fresh data; clone would duplicate
+        if classes.get(_sid) == 'placeholder':
+            continue
         if _tid in roster_ids and _sid in roster_ids:
             clone_targets.setdefault(_sid, []).append(_tid)
     _chan_attr_re = re.compile(r'channel="[^"]*"')

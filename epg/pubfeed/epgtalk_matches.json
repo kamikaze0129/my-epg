@@ -14,6 +14,11 @@
   "feed_code": "US",
   "tier": 1
  },
+ "5nacional.mx": {
+  "feed_channel_id": "I1003.16463.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
  "5star.uk": {
   "feed_channel_id": "I15.52336.schedulesdirect.org",
   "feed_code": "UK",
@@ -389,6 +394,11 @@
   "feed_code": "Latino",
   "tier": 2
  },
+ "EPG123.32749.XMLTV.CO": {
+  "feed_channel_id": "I693.32749.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
  "EPG123.62889.XMLTV.CO": {
   "feed_channel_id": "I129.20742.schedulesdirect.org",
   "feed_code": "Latino",
@@ -559,6 +569,11 @@
   "feed_code": "Latino",
   "tier": 1
  },
+ "KANALDL": {
+  "feed_channel_id": "I1023.119198.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
  "KTV.de": {
   "feed_channel_id": "I703.117379.schedulesdirect.org",
   "feed_code": "UK",
@@ -613,6 +628,11 @@
   "feed_channel_id": "I299.11006.schedulesdirect.org",
   "feed_code": "US",
   "tier": 2
+ },
+ "NTN24-M": {
+  "feed_channel_id": "I418.61988.schedulesdirect.org",
+  "feed_code": "US",
+  "tier": 1
  },
  "NatGeo.hu": {
   "feed_channel_id": "I778.49534.schedulesdirect.org",
@@ -829,6 +849,11 @@
   "feed_code": "US",
   "tier": 1
  },
+ "TUDNM": {
+  "feed_channel_id": "I717.38683.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
  "TVCNews.uk": {
   "feed_channel_id": "I1299.117901.schedulesdirect.org",
   "feed_code": "UK",
@@ -846,6 +871,11 @@
  },
  "TruTV.uk": {
   "feed_channel_id": "I246.10153.schedulesdirect.org",
+  "feed_code": "US",
+  "tier": 1
+ },
+ "UNIHD": {
+  "feed_channel_id": "I402.11118.schedulesdirect.org",
   "feed_code": "US",
   "tier": 1
  },
@@ -979,9 +1009,24 @@
   "feed_code": "UK",
   "tier": 1
  },
+ "ant3i.us": {
+  "feed_channel_id": "I33.16800.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
+ "antena3.es": {
+  "feed_channel_id": "I32.90309.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
  "aspiretv.us": {
   "feed_channel_id": "I381.97409.schedulesdirect.org",
   "feed_code": "US",
+  "tier": 1
+ },
+ "atreseries.es": {
+  "feed_channel_id": "I42.90917.schedulesdirect.org",
+  "feed_code": "Latino",
   "tier": 1
  },
  "axn.br": {
@@ -1014,6 +1059,11 @@
   "feed_code": "Latino",
   "tier": 2
  },
+ "azteca7.mx": {
+  "feed_channel_id": "I1015.16464.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
  "b4umusic.uk": {
   "feed_channel_id": "I90.68054.schedulesdirect.org",
   "feed_code": "UK",
@@ -1028,6 +1078,11 @@
   "feed_channel_id": "I96.48542.schedulesdirect.org",
   "feed_code": "UK",
   "tier": 2
+ },
+ "babytv.es": {
+  "feed_channel_id": "I104.56036.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
  },
  "babytv.it": {
   "feed_channel_id": "I96.48542.schedulesdirect.org",
@@ -1216,6 +1271,11 @@
  },
  "canal14.ni": {
   "feed_channel_id": "I124.90518.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
+ "canaladn40.mx": {
+  "feed_channel_id": "I1004.32279.schedulesdirect.org",
   "feed_code": "Latino",
   "tier": 1
  },
@@ -1974,6 +2034,11 @@
   "feed_code": "Latino",
   "tier": 2
  },
+ "elgourmet.us": {
+  "feed_channel_id": "I279.45910.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
  "epg-arg-cnn-en-espanol-hd-9969acf4": {
   "feed_channel_id": "I419.17054.schedulesdirect.org",
   "feed_code": "US",
@@ -2220,9 +2285,9 @@
   "tier": 2
  },
  "epg-co-caracol-international-hd-81d88460": {
-  "feed_channel_id": "I145.39719.schedulesdirect.org",
+  "feed_channel_id": "I144.104904.schedulesdirect.org",
   "feed_code": "Latino",
-  "tier": 2
+  "tier": 1
  },
  "epg-co-ntn24-96b7a406": {
   "feed_channel_id": "I418.61988.schedulesdirect.org",
@@ -2314,6 +2379,16 @@
   "feed_code": "US",
   "tier": 1
  },
+ "epg-la-caracol-ae225962": {
+  "feed_channel_id": "I144.104904.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
+ "epg-la-galavision-east-hd-ec72f03b": {
+  "feed_channel_id": "I404.68367.schedulesdirect.org",
+  "feed_code": "US",
+  "tier": 1
+ },
  "epg-la-telemundo-cb627741": {
   "feed_channel_id": "I193.24521.gracenote.com",
   "feed_code": "US",
@@ -2324,9 +2399,19 @@
   "feed_code": "US",
   "tier": 2
  },
+ "epg-mx-canal-de-las-estrellas-fhd-f79bb3db": {
+  "feed_channel_id": "I1004.16461.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
  "epg-mx-cnn-en-espa-ol-fef96dc2": {
   "feed_channel_id": "I419.17054.schedulesdirect.org",
   "feed_code": "US",
+  "tier": 1
+ },
+ "epg-mx-formula-noticias-fhd-cf72a531": {
+  "feed_channel_id": "I686.87167.schedulesdirect.org",
+  "feed_code": "Latino",
   "tier": 1
  },
  "epg-mx-foro-tv-fhd-66e36e70": {
@@ -2824,6 +2909,36 @@
   "feed_code": "US",
   "tier": 2
  },
+ "epg-usa-latin-antena-3-239710b6": {
+  "feed_channel_id": "I32.90309.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
+ "epg-usa-latin-atreseries-a68d689e": {
+  "feed_channel_id": "I42.90917.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
+ "epg-usa-latin-baby-tv-be8c7c78": {
+  "feed_channel_id": "I104.56036.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
+ "epg-usa-latin-forotv-fd3b1f59": {
+  "feed_channel_id": "I330.115731.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
+ "epg-usa-latin-nbc-universo-350f0d75": {
+  "feed_channel_id": "I410.14791.schedulesdirect.org",
+  "feed_code": "US",
+  "tier": 1
+ },
+ "epg-usa-latin-paramount-network-acd3081d": {
+  "feed_channel_id": "I241.11163.schedulesdirect.org",
+  "feed_code": "US",
+  "tier": 1
+ },
  "epg-usa-magnolia-network-a01f5ce3": {
   "feed_channel_id": "I230.18544.schedulesdirect.org",
   "feed_code": "US",
@@ -3183,6 +3298,11 @@
   "feed_channel_id": "I231.50747.schedulesdirect.org",
   "feed_code": "US",
   "tier": 2
+ },
+ "forotv.mx": {
+  "feed_channel_id": "I330.115731.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
  },
  "fox.mx": {
   "feed_channel_id": "I584.81785.schedulesdirect.org",
@@ -3684,6 +3804,11 @@
   "feed_code": "Latino",
   "tier": 1
  },
+ "m3u-la-latin-univision": {
+  "feed_channel_id": "I402.11118.schedulesdirect.org",
+  "feed_code": "US",
+  "tier": 1
+ },
  "m3u-la-telemundo": {
   "feed_channel_id": "I193.24521.gracenote.com",
   "feed_code": "US",
@@ -3708,6 +3833,11 @@
   "feed_channel_id": "I193.24521.gracenote.com",
   "feed_code": "US",
   "tier": 2
+ },
+ "m3u-la-univision-east-hd": {
+  "feed_channel_id": "I402.11118.schedulesdirect.org",
+  "feed_code": "US",
+  "tier": 1
  },
  "m3u-usa-amc": {
   "feed_channel_id": "I254.10021.schedulesdirect.org",
@@ -3742,6 +3872,16 @@
  "m3u-usa-haunt-tv": {
   "feed_channel_id": "I541.132955.schedulesdirect.org",
   "feed_code": "UK",
+  "tier": 1
+ },
+ "m3u-usa-latin-hitn": {
+  "feed_channel_id": "I461.17142.schedulesdirect.org",
+  "feed_code": "US",
+  "tier": 1
+ },
+ "m3u-usa-latin-tooncast": {
+  "feed_channel_id": "I711.63109.schedulesdirect.org",
+  "feed_code": "Latino",
   "tier": 1
  },
  "m3u-usa-next-level-sports": {
@@ -3942,6 +4082,11 @@
  "mtvmusic.uk": {
   "feed_channel_id": "I762.58695.schedulesdirect.org",
   "feed_code": "UK",
+  "tier": 1
+ },
+ "multimedios.mx": {
+  "feed_channel_id": "I490.91505.schedulesdirect.org",
+  "feed_code": "Latino",
   "tier": 1
  },
  "natgeo.ca": {
@@ -4228,6 +4373,11 @@
   "feed_channel_id": "I1046.131428.schedulesdirect.org",
   "feed_code": "UK",
   "tier": 2
+ },
+ "pelicula.us": {
+  "feed_channel_id": "I207.19736.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
  },
  "pixltv.us": {
   "feed_channel_id": "I388.70113.gracenote.com",
@@ -4729,6 +4879,16 @@
   "feed_code": "Latino",
   "tier": 1
  },
+ "tefei.us": {
+  "feed_channel_id": "I684.16189.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
+ "telehit.us": {
+  "feed_channel_id": "I687.15211.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
+ },
  "telemundokmasld.us": {
   "feed_channel_id": "I193.24521.gracenote.com",
   "feed_code": "US",
@@ -4793,6 +4953,11 @@
   "feed_channel_id": "I245.11164.schedulesdirect.org",
   "feed_code": "US",
   "tier": 2
+ },
+ "tnt.es": {
+  "feed_channel_id": "I700.80807.schedulesdirect.org",
+  "feed_code": "Latino",
+  "tier": 1
  },
  "tnt.mx": {
   "feed_channel_id": "I245.11164.schedulesdirect.org",
