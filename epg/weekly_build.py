@@ -281,6 +281,30 @@ ROSTER_ADDITIONS = {  # target_id: display_name (icon filled by icon stages)
     # were added then dropped same day -- both shut down 2025-08-15, no
     # schedule source exists (Chris's call).
     'cinemaxespanol.us': 'USA Cinemax en Español',
+    # 24/7 Christmas (2026-12-19, Chris approved): 20 playlist channels
+    # with no guide entry; display names exact to playlist (incl. ᴴᴰ) so
+    # TiviMate name-matching lands; family logos via chris_icon_urls.json;
+    # honest rolling placeholders (no schedule source exists).
+    'm3u-247-ambient-1': 'Ambient 1 ᴴᴰ',
+    'm3u-247-ambient-2': 'Ambient 2 ᴴᴰ',
+    'm3u-247-ambient-3': 'Ambient 3 ᴴᴰ',
+    'm3u-247-ambient-4': 'Ambient 4 ᴴᴰ',
+    'm3u-247-ambient-5': 'Ambient 5 ᴴᴰ',
+    'm3u-247-atmosphere-1': 'Atmosphere 1 ᴴᴰ',
+    'm3u-247-atmosphere-2': 'Atmosphere 2 ᴴᴰ',
+    'm3u-247-xmas-junior-1': 'Xmas-Junior 1 ᴴᴰ',
+    'm3u-247-xmas-junior-2': 'Xmas-Junior 2 ᴴᴰ',
+    'm3u-247-xmas-kids-1': 'Xmas-Kids 1 ᴴᴰ',
+    'm3u-247-xmas-kids-2': 'Xmas-Kids 2 ᴴᴰ',
+    'm3u-247-xmas-movie-1': 'Xmas-Movie 1 ᴴᴰ',
+    'm3u-247-xmas-movie-2': 'Xmas-Movie 2 ᴴᴰ',
+    'm3u-247-xmas-movie-3': 'Xmas-Movie 3 ᴴᴰ',
+    'm3u-247-xmas-music-1': 'Xmas-Music 1 ᴴᴰ',
+    'm3u-247-xmas-music-2': 'Xmas-Music 2 ᴴᴰ',
+    'm3u-247-xmas-premiere-1': 'Xmas-Premiere 1 ᴴᴰ',
+    'm3u-247-xmas-premiere-2': 'Xmas-Premiere 2 ᴴᴰ',
+    'm3u-247-xmas-premiere-3': 'Xmas-Premiere 3 ᴴᴰ',
+    'm3u-247-xmas-show': 'Xmas-Show ᴴᴰ',
 }
 
 # Display-name disambiguation for channels that share a name with another
