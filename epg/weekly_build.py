@@ -631,7 +631,10 @@ CABLE_SCHEDULE = os.path.join(BUILD_DIR, 'cable_schedule.json')
 # >6h before the anchor are no longer carried). ~300k = real future coverage
 # + rolling placeholders; the old 561k figure counted ~263k dead past
 # programmes that TiviMate never renders.
-KNOWN_CHANNELS = 10940
+# 2026-12-19: bumped 10940 -> 11200 at Chris's word after Christmas (+20)
+# and adult (+115) roster additions took the guide to 11,143 channels,
+# 15 under the old 11,158 ceiling. New band: 10,976-11,424.
+KNOWN_CHANNELS = 11200
 KNOWN_PROGRAMMES = 745000  # empirical: 2026-09-27 CI with service XML has ~620k (was 560k without)
 KNOWN_ICONS = 10550
 
