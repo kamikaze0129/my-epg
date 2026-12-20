@@ -424,6 +424,23 @@ ROSTER_ADDITIONS = {  # target_id: display_name (icon filled by icon stages)
     'm3u-247-wifes-pov': 'Wifes POV',
     'm3u-247-xempire-network': 'XEmpire Network',
     'm3u-247-zero-tolerance': 'Zero Tolerance',
+    # 24/7 Adult final 14 (2026-12-20, Chris approved): the channels
+    # the image tool blocked on 2026-12-19; 4 AI-generated on retry
+    # with typography prompts, 10 text-rendered to match the set.
+    'm3u-247-anal-bbc': 'Anal BBC',
+    'm3u-247-anal-violation': 'Anal Violation',
+    'm3u-247-dtf-sluts': 'DTF Sluts',
+    'm3u-247-exploited-college-girls': 'Exploited College Girls',
+    'm3u-247-freeuse-milf': 'Freeuse MILF',
+    'm3u-247-hijab-hookup': 'Hijab Hookup',
+    'm3u-247-milf-next-door': 'MILF Next Door',
+    'm3u-247-mrbigfatdick': 'MrBigFatDick',
+    'm3u-247-mug-fucked': 'Mug Fucked',
+    'm3u-247-porn-star-spa': 'Porn Star Spa',
+    'm3u-247-teen-pies': 'Teen Pies',
+    'm3u-247-teenage-anal-sluts': 'Teenage Anal Sluts',
+    'm3u-247-teens-do-porn': 'Teens Do Porn',
+    'm3u-247-the-jerk-off-games': 'The Jerk OFF Games',
 }
 
 # Display-name disambiguation for channels that share a name with another
