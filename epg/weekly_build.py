@@ -652,7 +652,11 @@ CABLE_SCHEDULE = os.path.join(BUILD_DIR, 'cable_schedule.json')
 # and adult (+115) roster additions took the guide to 11,143 channels,
 # 15 under the old 11,158 ceiling. New band: 10,976-11,424.
 KNOWN_CHANNELS = 11200
-KNOWN_PROGRAMMES = 745000  # empirical: 2026-09-27 CI with service XML has ~620k (was 560k without)
+# 2026-12-20: bumped 745000 -> 820000 at Chris's word after Sunday build
+# failed the programme ceiling (884,505 vs 856,749 max) with fresh same-day
+# locals/cable data + 149 new Christmas/adult channels. New band:
+# 697,000-943,000.
+KNOWN_PROGRAMMES = 820000  # empirical: 2026-09-27 CI with service XML has ~620k (was 560k without)
 KNOWN_ICONS = 10550
 
 # Hard gates.
