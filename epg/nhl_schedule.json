@@ -2,8 +2,8 @@
  "_meta": {
   "season": null,
   "week": null,
-  "valid_until_utc": "2026-12-30T07:00:00+00:00",
-  "generated_utc": "2026-12-23T11:40:21.868948+00:00",
+  "valid_until_utc": "2026-12-31T07:00:00+00:00",
+  "generated_utc": "2026-12-24T11:40:07.093249+00:00",
   "source": "ESPN scoreboard API (auto)",
   "note": "Upcoming NHL games -> USA NHL 01-06 in chronological order, cycling. Channel->game mapping is best-effort."
  },
@@ -13,14 +13,15 @@
   "  <programme start=\"20261227220000 +0000\" stop=\"20261228010000 +0000\" channel=\"m3u-usa-nhl-01\">\n    <title>NHL Hockey: New York Rangers at St. Louis Blues</title>\n    <desc>New York Rangers at St. Louis Blues. Puck drop 6:00 PM ET on ESPN+. Enterprise Center, St. Louis.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
   "  <programme start=\"20261228190000 +0000\" stop=\"20261228220000 +0000\" channel=\"m3u-usa-nhl-01\">\n    <title>NHL Hockey: Vegas Golden Knights at Minnesota Wild</title>\n    <desc>Vegas Golden Knights at Minnesota Wild. Puck drop 3:00 PM ET on ESPN+. Grand Casino Arena, Saint Paul.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
   "  <programme start=\"20261229023000 +0000\" stop=\"20261229053000 +0000\" channel=\"m3u-usa-nhl-01\">\n    <title>NHL Hockey: Los Angeles Kings at Vancouver Canucks</title>\n    <desc>Los Angeles Kings at Vancouver Canucks. Puck drop 10:30 PM ET on ESPN+. Rogers Arena, Vancouver.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
-  "  <programme start=\"20261230010000 +0000\" stop=\"20261230040000 +0000\" channel=\"m3u-usa-nhl-01\">\n    <title>NHL Hockey: Vegas Golden Knights at Chicago Blackhawks</title>\n    <desc>Vegas Golden Knights at Chicago Blackhawks. Puck drop 9:00 PM ET on ESPN+. United Center, Chicago.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n"
+  "  <programme start=\"20261230010000 +0000\" stop=\"20261230040000 +0000\" channel=\"m3u-usa-nhl-01\">\n    <title>NHL Hockey: Vegas Golden Knights at Chicago Blackhawks</title>\n    <desc>Vegas Golden Knights at Chicago Blackhawks. Puck drop 9:00 PM ET on ESPN+. United Center, Chicago.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
+  "  <programme start=\"20261230210000 +0000\" stop=\"20261231000000 +0000\" channel=\"m3u-usa-nhl-01\">\n    <title>NHL Hockey: Washington Capitals at New York Islanders</title>\n    <desc>Washington Capitals at New York Islanders. Puck drop 5:00 PM ET on ESPN+. UBS Arena, Elmont.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n"
  ],
  "_display_names": {
-  "m3u-usa-nhl-01": "USA NHL 01: Vegas Golden Knights vs Chicago Blackhawks @ 9:00 PM ET",
-  "m3u-usa-nhl-02": "USA NHL 02: San Jose Sharks vs Calgary Flames @ 9:00 PM ET",
-  "m3u-usa-nhl-03": "USA NHL 03: St. Louis Blues vs Colorado Avalanche @ 10:00 PM ET",
-  "m3u-usa-nhl-04": "USA NHL 04: New Jersey Devils vs Utah Mammoth @ 10:00 PM ET",
-  "m3u-usa-nhl-05": "USA NHL 05: Philadelphia Flyers vs Seattle Kraken @ 10:40 PM ET",
+  "m3u-usa-nhl-01": "USA NHL 01: Washington Capitals vs New York Islanders @ 5:00 PM ET",
+  "m3u-usa-nhl-02": "USA NHL 02: Buffalo Sabres vs Florida Panthers @ 8:00 PM ET",
+  "m3u-usa-nhl-03": "USA NHL 03: Edmonton Oilers vs Boston Bruins @ 8:30 PM ET",
+  "m3u-usa-nhl-04": "USA NHL 04: Seattle Kraken vs Vancouver Canucks @ 10:30 PM ET",
+  "m3u-usa-nhl-05": "USA NHL 05: Toronto Maple Leafs vs Los Angeles Kings @ 11:00 PM ET",
   "m3u-usa-nhl-06": "USA NHL 06: Toronto Maple Leafs vs Anaheim Ducks @ 11:00 PM ET"
  },
  "m3u-usa-nhl-02": [
@@ -29,7 +30,8 @@
   "  <programme start=\"20261227230000 +0000\" stop=\"20261228020000 +0000\" channel=\"m3u-usa-nhl-02\">\n    <title>NHL Hockey: Edmonton Oilers at Columbus Blue Jackets</title>\n    <desc>Edmonton Oilers at Columbus Blue Jackets. Puck drop 7:00 PM ET on ESPN+. Nationwide Arena, Columbus.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
   "  <programme start=\"20261229000000 +0000\" stop=\"20261229030000 +0000\" channel=\"m3u-usa-nhl-02\">\n    <title>NHL Hockey: Detroit Red Wings at Buffalo Sabres</title>\n    <desc>Detroit Red Wings at Buffalo Sabres. Puck drop 8:00 PM ET on ESPN+. KeyBank Center, Buffalo.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
   "  <programme start=\"20261230000000 +0000\" stop=\"20261230030000 +0000\" channel=\"m3u-usa-nhl-02\">\n    <title>NHL Hockey: Columbus Blue Jackets at Montreal Canadiens</title>\n    <desc>Columbus Blue Jackets at Montreal Canadiens. Puck drop 8:00 PM ET on ESPN+. Bell Centre, Montreal.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
-  "  <programme start=\"20261230010000 +0000\" stop=\"20261230040000 +0000\" channel=\"m3u-usa-nhl-02\">\n    <title>NHL Hockey: San Jose Sharks at Calgary Flames</title>\n    <desc>San Jose Sharks at Calgary Flames. Puck drop 9:00 PM ET on ESPN+. Scotiabank Saddledome, Calgary.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n"
+  "  <programme start=\"20261230010000 +0000\" stop=\"20261230040000 +0000\" channel=\"m3u-usa-nhl-02\">\n    <title>NHL Hockey: San Jose Sharks at Calgary Flames</title>\n    <desc>San Jose Sharks at Calgary Flames. Puck drop 9:00 PM ET on ESPN+. Scotiabank Saddledome, Calgary.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
+  "  <programme start=\"20261231000000 +0000\" stop=\"20261231030000 +0000\" channel=\"m3u-usa-nhl-02\">\n    <title>NHL Hockey: Buffalo Sabres at Florida Panthers</title>\n    <desc>Buffalo Sabres at Florida Panthers. Puck drop 8:00 PM ET on ESPN+. Amerant Bank Arena, Sunrise.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n"
  ],
  "m3u-usa-nhl-03": [
   "  <programme start=\"20261227000000 +0000\" stop=\"20261227030000 +0000\" channel=\"m3u-usa-nhl-03\">\n    <title>NHL Hockey: New Jersey Devils at Buffalo Sabres</title>\n    <desc>New Jersey Devils at Buffalo Sabres. Puck drop 8:00 PM ET on ESPN+. KeyBank Center, Buffalo.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
@@ -37,7 +39,8 @@
   "  <programme start=\"20261228000000 +0000\" stop=\"20261228030000 +0000\" channel=\"m3u-usa-nhl-03\">\n    <title>NHL Hockey: Dallas Stars at Montreal Canadiens</title>\n    <desc>Dallas Stars at Montreal Canadiens. Puck drop 8:00 PM ET on ESPN+. Bell Centre, Montreal.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
   "  <programme start=\"20261229000000 +0000\" stop=\"20261229030000 +0000\" channel=\"m3u-usa-nhl-03\">\n    <title>NHL Hockey: Nashville Predators at Florida Panthers</title>\n    <desc>Nashville Predators at Florida Panthers. Puck drop 8:00 PM ET on ESPN+. Amerant Bank Arena, Sunrise.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
   "  <programme start=\"20261230000000 +0000\" stop=\"20261230030000 +0000\" channel=\"m3u-usa-nhl-03\">\n    <title>NHL Hockey: Dallas Stars at Ottawa Senators</title>\n    <desc>Dallas Stars at Ottawa Senators. Puck drop 8:00 PM ET on ESPN+. Canadian Tire Centre, Ottawa.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
-  "  <programme start=\"20261230020000 +0000\" stop=\"20261230050000 +0000\" channel=\"m3u-usa-nhl-03\">\n    <title>NHL Hockey: St. Louis Blues at Colorado Avalanche</title>\n    <desc>St. Louis Blues at Colorado Avalanche. Puck drop 10:00 PM ET on ESPN+. Ball Arena, Denver.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n"
+  "  <programme start=\"20261230020000 +0000\" stop=\"20261230050000 +0000\" channel=\"m3u-usa-nhl-03\">\n    <title>NHL Hockey: St. Louis Blues at Colorado Avalanche</title>\n    <desc>St. Louis Blues at Colorado Avalanche. Puck drop 10:00 PM ET on ESPN+. Ball Arena, Denver.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
+  "  <programme start=\"20261231003000 +0000\" stop=\"20261231033000 +0000\" channel=\"m3u-usa-nhl-03\">\n    <title>NHL Hockey: Edmonton Oilers at Boston Bruins</title>\n    <desc>Edmonton Oilers at Boston Bruins. Puck drop 8:30 PM ET on ESPN+. TD Garden, Boston.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n"
  ],
  "m3u-usa-nhl-04": [
   "  <programme start=\"20261227000000 +0000\" stop=\"20261227030000 +0000\" channel=\"m3u-usa-nhl-04\">\n    <title>NHL Hockey: Toronto Maple Leafs at Montreal Canadiens</title>\n    <desc>Toronto Maple Leafs at Montreal Canadiens. Puck drop 8:00 PM ET on ESPN+. Bell Centre, Montreal.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
@@ -45,7 +48,8 @@
   "  <programme start=\"20261228000000 +0000\" stop=\"20261228030000 +0000\" channel=\"m3u-usa-nhl-04\">\n    <title>NHL Hockey: Boston Bruins at New Jersey Devils</title>\n    <desc>Boston Bruins at New Jersey Devils. Puck drop 8:00 PM ET on ESPN+. Prudential Center, Newark.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
   "  <programme start=\"20261229000000 +0000\" stop=\"20261229030000 +0000\" channel=\"m3u-usa-nhl-04\">\n    <title>NHL Hockey: Edmonton Oilers at Washington Capitals</title>\n    <desc>Edmonton Oilers at Washington Capitals. Puck drop 8:00 PM ET on ESPN+. Capital One Arena, Washington.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
   "  <programme start=\"20261230000000 +0000\" stop=\"20261230030000 +0000\" channel=\"m3u-usa-nhl-04\">\n    <title>NHL Hockey: Nashville Predators at Tampa Bay Lightning</title>\n    <desc>Nashville Predators at Tampa Bay Lightning. Puck drop 8:00 PM ET on ESPN+. Benchmark International Arena, Tampa.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
-  "  <programme start=\"20261230020000 +0000\" stop=\"20261230050000 +0000\" channel=\"m3u-usa-nhl-04\">\n    <title>NHL Hockey: New Jersey Devils at Utah Mammoth</title>\n    <desc>New Jersey Devils at Utah Mammoth. Puck drop 10:00 PM ET on ESPN+. Delta Center, Salt Lake City.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n"
+  "  <programme start=\"20261230020000 +0000\" stop=\"20261230050000 +0000\" channel=\"m3u-usa-nhl-04\">\n    <title>NHL Hockey: New Jersey Devils at Utah Mammoth</title>\n    <desc>New Jersey Devils at Utah Mammoth. Puck drop 10:00 PM ET on ESPN+. Delta Center, Salt Lake City.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
+  "  <programme start=\"20261231023000 +0000\" stop=\"20261231053000 +0000\" channel=\"m3u-usa-nhl-04\">\n    <title>NHL Hockey: Seattle Kraken at Vancouver Canucks</title>\n    <desc>Seattle Kraken at Vancouver Canucks. Puck drop 10:30 PM ET on ESPN+. Rogers Arena, Vancouver.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n"
  ],
  "m3u-usa-nhl-05": [
   "  <programme start=\"20261227000000 +0000\" stop=\"20261227030000 +0000\" channel=\"m3u-usa-nhl-05\">\n    <title>NHL Hockey: Pittsburgh Penguins at Carolina Hurricanes</title>\n    <desc>Pittsburgh Penguins at Carolina Hurricanes. Puck drop 8:00 PM ET on ESPN+. Lenovo Center, Raleigh.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
@@ -53,7 +57,8 @@
   "  <programme start=\"20261228000000 +0000\" stop=\"20261228030000 +0000\" channel=\"m3u-usa-nhl-05\">\n    <title>NHL Hockey: Ottawa Senators at New York Islanders</title>\n    <desc>Ottawa Senators at New York Islanders. Puck drop 8:00 PM ET on ESPN+. UBS Arena, Elmont.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
   "  <programme start=\"20261229000000 +0000\" stop=\"20261229030000 +0000\" channel=\"m3u-usa-nhl-05\">\n    <title>NHL Hockey: Tampa Bay Lightning at Carolina Hurricanes</title>\n    <desc>Tampa Bay Lightning at Carolina Hurricanes. Puck drop 8:00 PM ET on ESPN+. Lenovo Center, Raleigh.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
   "  <programme start=\"20261230000000 +0000\" stop=\"20261230030000 +0000\" channel=\"m3u-usa-nhl-05\">\n    <title>NHL Hockey: Detroit Red Wings at New York Rangers</title>\n    <desc>Detroit Red Wings at New York Rangers. Puck drop 8:00 PM ET on ESPN+. Madison Square Garden, New York.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
-  "  <programme start=\"20261230024000 +0000\" stop=\"20261230054000 +0000\" channel=\"m3u-usa-nhl-05\">\n    <title>NHL Hockey: Philadelphia Flyers at Seattle Kraken</title>\n    <desc>Philadelphia Flyers at Seattle Kraken. Puck drop 10:40 PM ET on ESPN+. Climate Pledge Arena, Seattle.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n"
+  "  <programme start=\"20261230024000 +0000\" stop=\"20261230054000 +0000\" channel=\"m3u-usa-nhl-05\">\n    <title>NHL Hockey: Philadelphia Flyers at Seattle Kraken</title>\n    <desc>Philadelphia Flyers at Seattle Kraken. Puck drop 10:40 PM ET on ESPN+. Climate Pledge Arena, Seattle.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
+  "  <programme start=\"20261231030000 +0000\" stop=\"20261231060000 +0000\" channel=\"m3u-usa-nhl-05\">\n    <title>NHL Hockey: Toronto Maple Leafs at Los Angeles Kings</title>\n    <desc>Toronto Maple Leafs at Los Angeles Kings. Puck drop 11:00 PM ET on ESPN+. crypto.com Arena, Los Angeles.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n"
  ],
  "m3u-usa-nhl-06": [
   "  <programme start=\"20261227000000 +0000\" stop=\"20261227030000 +0000\" channel=\"m3u-usa-nhl-06\">\n    <title>NHL Hockey: Detroit Red Wings at Nashville Predators</title>\n    <desc>Detroit Red Wings at Nashville Predators. Puck drop 8:00 PM ET on ESPN+. Bridgestone Arena, Nashville.</desc>\n    <category>Sports</category>\n    <category>Hockey</category>\n  </programme>\n",
