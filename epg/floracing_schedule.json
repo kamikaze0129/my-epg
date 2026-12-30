@@ -1,7 +1,7 @@
 {
  "_meta": {
   "valid_until_utc": "2027-01-03T20:00:00+00:00",
-  "generated_utc": "2026-12-29T12:00:34.704845+00:00",
+  "generated_utc": "2026-12-30T12:00:35.144581+00:00",
   "source": "api.floracing.com public schedule (auto)",
   "note": "FloRacing events -> USA Flo Racing (m3u-usa-flo-racing). Real titles/times from FloRacing's own schedule; overlapping evening events kept at real times (best-effort, one channel). Marathon/evergreen blocks capped at 6h."
  },
@@ -9,11 +9,9 @@
   "m3u-usa-flo-racing": "USA Flo Racing"
  },
  "m3u-usa-flo-racing": [
-  "  <programme start=\"20261229115954 +0000\" stop=\"20261229175954 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>High Limit International at Perth</title>\n    <desc>High Limit International at Perth -- Perth Motorplex \u00b7 Kwinana Beach, WA \u00b7 Day 2. 6:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261229115954 +0000\" stop=\"20261229175954 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>FloRacing 24/7</title>\n    <desc>FloRacing 24/7 -- Austin, TX. 6:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261229115954 +0000\" stop=\"20261229175954 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PBR RidePass</title>\n    <desc>PBR RidePass. 6:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261229140000 +0000\" stop=\"20261229200000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Tulsa Shootout</title>\n    <desc>Tulsa Shootout -- SageNet Center \u00b7 Tulsa, OK \u00b7 Day 2. 9:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20261230083000 +0000\" stop=\"20261230143000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>High Limit International at Perth</title>\n    <desc>High Limit International at Perth -- Perth Motorplex \u00b7 Kwinana Beach, WA \u00b7 Day 3. 3:30 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261230115953 +0000\" stop=\"20261230155959 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>High Limit International at Perth</title>\n    <desc>High Limit International at Perth -- Perth Motorplex \u00b7 Kwinana Beach, WA \u00b7 Day 3. 6:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261230115953 +0000\" stop=\"20261230175953 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>FloRacing 24/7</title>\n    <desc>FloRacing 24/7 -- Austin, TX. 6:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20261230115953 +0000\" stop=\"20261230175953 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>PBR RidePass</title>\n    <desc>PBR RidePass. 6:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20261230140000 +0000\" stop=\"20261230200000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Tulsa Shootout</title>\n    <desc>Tulsa Shootout -- SageNet Center \u00b7 Tulsa, OK \u00b7 Day 3. 9:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20261231150000 +0000\" stop=\"20261231210000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Tulsa Shootout</title>\n    <desc>Tulsa Shootout -- SageNet Center \u00b7 Tulsa, OK \u00b7 Day 4. 10:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20270101150000 +0000\" stop=\"20270101210000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Tulsa Shootout</title>\n    <desc>Tulsa Shootout -- SageNet Center \u00b7 Tulsa, OK \u00b7 Day 5. 10:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
