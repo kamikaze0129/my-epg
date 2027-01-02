@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "valid_until_utc": "2027-01-07T23:50:00+00:00",
-  "generated_utc": "2027-01-01T12:00:25.288378+00:00",
+  "valid_until_utc": "2027-01-08T21:50:00+00:00",
+  "generated_utc": "2027-01-02T12:00:27.142695+00:00",
   "source": "api.floracing.com public schedule (auto)",
   "note": "FloRacing events -> USA Flo Racing (m3u-usa-flo-racing). Real titles/times from FloRacing's own schedule; overlapping evening events kept at real times (best-effort, one channel). Marathon/evergreen blocks capped at 6h."
  },
@@ -9,11 +9,11 @@
   "m3u-usa-flo-racing": "USA Flo Racing"
  },
  "m3u-usa-flo-racing": [
-  "  <programme start=\"20270101115953 +0000\" stop=\"20270101175953 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>FloRacing 24/7</title>\n    <desc>FloRacing 24/7 -- Austin, TX. 6:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20270101150000 +0000\" stop=\"20270101210000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Tulsa Shootout</title>\n    <desc>Tulsa Shootout -- SageNet Center \u00b7 Tulsa, OK \u00b7 Day 5. 10:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20270102115953 +0000\" stop=\"20270102175953 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>FloRacing 24/7</title>\n    <desc>FloRacing 24/7 -- Austin, TX. 6:59 AM ET. LIVE now on FloRacing.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20270102140000 +0000\" stop=\"20270102200000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Hartford Snocross Rounds 3 &amp; 4</title>\n    <desc>Hartford Snocross Rounds 3 &amp; 4 -- Hartford Snocross \u00b7 Hartford, WI \u00b7 Day 1. 9:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20270102160000 +0000\" stop=\"20270102220000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Tulsa Shootout</title>\n    <desc>Tulsa Shootout -- SageNet Center \u00b7 Tulsa, OK \u00b7 Day 6. 11:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
   "  <programme start=\"20270103140000 +0000\" stop=\"20270103200000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Hartford Snocross Rounds 3 &amp; 4</title>\n    <desc>Hartford Snocross Rounds 3 &amp; 4 -- Hartford Snocross \u00b7 Hartford, WI \u00b7 Day 2. 9:00 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
-  "  <programme start=\"20270107175000 +0000\" stop=\"20270107235000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Vintage World Champ Snowmobile Races</title>\n    <desc>Vintage World Champ Snowmobile Races -- 1311 N Railroad St \u00b7 Eagle River, WI \u00b7 Day 1. 12:50 PM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n"
+  "  <programme start=\"20270107175000 +0000\" stop=\"20270107235000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Vintage World Champ Snowmobile Races</title>\n    <desc>Vintage World Champ Snowmobile Races -- 1311 N Railroad St \u00b7 Eagle River, WI \u00b7 Day 1. 12:50 PM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n",
+  "  <programme start=\"20270108155000 +0000\" stop=\"20270108215000 +0000\" channel=\"m3u-usa-flo-racing\">\n    <title>Vintage World Champ Snowmobile Races</title>\n    <desc>Vintage World Champ Snowmobile Races -- 1311 N Railroad St \u00b7 Eagle River, WI \u00b7 Day 2. 10:50 AM ET.</desc>\n    <category>Sports</category>\n    <category>Auto Racing</category>\n  </programme>\n"
  ]
 }
